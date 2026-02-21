@@ -1,0 +1,2001 @@
+CustomerID,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,RFM_Score_Avg,Segment,High_Value,At_Risk,Priority
+1,145,15,4159.33,4,4,5,445,4.333333333333333,Champions,True,False,False
+2,16,19,5113.93,5,5,5,555,5.0,Champions,True,False,False
+3,76,28,8822.52,4,5,5,455,4.666666666666667,Champions,True,False,False
+4,10,40,11568.22,5,5,5,555,5.0,Champions,True,False,False
+5,20,25,6901.9800000000005,5,5,5,555,5.0,Champions,True,False,False
+6,45,33,9561.32,5,5,5,555,5.0,Champions,True,False,False
+7,44,28,8544.0,5,5,5,555,5.0,Champions,True,False,False
+8,35,32,10545.8,5,5,5,555,5.0,Champions,True,False,False
+9,20,24,5203.58,5,5,5,555,5.0,Champions,True,False,False
+10,17,40,9323.05,5,5,5,555,5.0,Champions,True,False,False
+11,17,20,4411.240000000001,5,5,5,555,5.0,Champions,True,False,False
+12,23,24,7896.98,5,5,5,555,5.0,Champions,True,False,False
+13,11,36,11248.12,5,5,5,555,5.0,Champions,True,False,False
+14,65,24,6827.25,4,5,5,455,4.666666666666667,Champions,True,False,False
+15,34,34,9792.9,5,5,5,555,5.0,Champions,True,False,False
+16,33,35,9441.51,5,5,5,555,5.0,Champions,True,False,False
+17,33,26,6376.12,5,5,5,555,5.0,Champions,True,False,False
+18,27,39,10703.13,5,5,5,555,5.0,Champions,True,False,False
+19,152,23,6328.69,4,5,5,455,4.666666666666667,Champions,True,False,False
+20,36,28,8514.95,5,5,5,555,5.0,Champions,True,False,False
+21,41,28,8110.26,5,5,5,555,5.0,Champions,True,False,False
+22,49,26,8617.58,5,5,5,555,5.0,Champions,True,False,False
+23,42,39,12032.18,5,5,5,555,5.0,Champions,True,False,False
+24,27,22,5545.34,5,5,5,555,5.0,Champions,True,False,False
+25,45,24,8896.19,5,5,5,555,5.0,Champions,True,False,False
+26,46,22,4975.64,5,5,5,555,5.0,Champions,True,False,False
+27,29,19,5434.35,5,5,5,555,5.0,Champions,True,False,False
+28,87,21,6395.35,4,5,5,455,4.666666666666667,Champions,True,False,False
+29,18,23,7192.31,5,5,5,555,5.0,Champions,True,False,False
+30,38,39,12384.34,5,5,5,555,5.0,Champions,True,False,False
+31,20,27,8269.51,5,5,5,555,5.0,Champions,True,False,False
+32,31,40,10734.51,5,5,5,555,5.0,Champions,True,False,False
+33,36,32,7535.17,5,5,5,555,5.0,Champions,True,False,False
+34,53,38,9600.21,5,5,5,555,5.0,Champions,True,False,False
+35,76,33,10883.9,4,5,5,455,4.666666666666667,Champions,True,False,False
+36,28,17,4663.62,5,4,5,545,4.666666666666667,Champions,True,False,False
+37,37,35,9618.31,5,5,5,555,5.0,Champions,True,False,False
+38,27,27,7067.42,5,5,5,555,5.0,Champions,True,False,False
+39,29,24,6884.73,5,5,5,555,5.0,Champions,True,False,False
+40,36,28,8191.81,5,5,5,555,5.0,Champions,True,False,False
+41,7,34,7696.96,5,5,5,555,5.0,Champions,True,False,False
+42,85,18,6571.01,4,4,5,445,4.333333333333333,Champions,True,False,False
+43,102,22,6121.9800000000005,4,5,5,455,4.666666666666667,Champions,True,False,False
+44,26,40,10365.54,5,5,5,555,5.0,Champions,True,False,False
+45,31,16,4713.14,5,4,5,545,4.666666666666667,Champions,True,False,False
+46,131,15,4186.75,4,4,5,445,4.333333333333333,Champions,True,False,False
+47,11,33,10487.54,5,5,5,555,5.0,Champions,True,False,False
+48,35,20,6146.08,5,5,5,555,5.0,Champions,True,False,False
+49,1,37,10209.74,5,5,5,555,5.0,Champions,True,False,False
+50,67,22,7780.45,4,5,5,455,4.666666666666667,Champions,True,False,False
+51,17,27,7862.19,5,5,5,555,5.0,Champions,True,False,False
+52,80,35,10267.6,4,5,5,455,4.666666666666667,Champions,True,False,False
+53,38,26,8670.27,5,5,5,555,5.0,Champions,True,False,False
+54,8,32,9460.99,5,5,5,555,5.0,Champions,True,False,False
+55,42,21,5714.59,5,5,5,555,5.0,Champions,True,False,False
+56,26,27,8266.13,5,5,5,555,5.0,Champions,True,False,False
+57,16,25,6279.9800000000005,5,5,5,555,5.0,Champions,True,False,False
+58,22,20,5735.599999999999,5,5,5,555,5.0,Champions,True,False,False
+59,48,35,10482.46,5,5,5,555,5.0,Champions,True,False,False
+60,8,17,4824.07,5,4,5,545,4.666666666666667,Champions,True,False,False
+61,62,40,10895.08,4,5,5,455,4.666666666666667,Champions,True,False,False
+62,587,19,5131.18,2,5,5,255,4.0,About to Sleep,True,True,True
+63,593,28,7615.41,2,5,5,255,4.0,About to Sleep,True,True,True
+64,10,17,3677.44,5,4,5,545,4.666666666666667,Champions,True,False,False
+65,20,19,5169.97,5,5,5,555,5.0,Champions,True,False,False
+66,30,37,10693.99,5,5,5,555,5.0,Champions,True,False,False
+67,16,27,8032.51,5,5,5,555,5.0,Champions,True,False,False
+68,45,30,9868.78,5,5,5,555,5.0,Champions,True,False,False
+69,77,21,5501.6900000000005,4,5,5,455,4.666666666666667,Champions,True,False,False
+70,20,35,11520.57,5,5,5,555,5.0,Champions,True,False,False
+71,50,28,7587.37,5,5,5,555,5.0,Champions,True,False,False
+72,17,15,4655.2,5,4,5,545,4.666666666666667,Champions,True,False,False
+73,21,27,8189.66,5,5,5,555,5.0,Champions,True,False,False
+74,50,38,9670.4,5,5,5,555,5.0,Champions,True,False,False
+75,15,31,9143.630000000001,5,5,5,555,5.0,Champions,True,False,False
+76,15,27,6895.28,5,5,5,555,5.0,Champions,True,False,False
+77,82,19,5288.96,4,5,5,455,4.666666666666667,Champions,True,False,False
+78,34,26,8052.32,5,5,5,555,5.0,Champions,True,False,False
+79,33,28,9571.84,5,5,5,555,5.0,Champions,True,False,False
+80,12,32,8716.6,5,5,5,555,5.0,Champions,True,False,False
+81,21,32,8621.11,5,5,5,555,5.0,Champions,True,False,False
+82,25,18,4507.33,5,4,5,545,4.666666666666667,Champions,True,False,False
+83,36,32,9341.4,5,5,5,555,5.0,Champions,True,False,False
+84,69,20,5628.45,4,5,5,455,4.666666666666667,Champions,True,False,False
+85,20,37,10611.31,5,5,5,555,5.0,Champions,True,False,False
+86,18,20,5104.01,5,5,5,555,5.0,Champions,True,False,False
+87,15,29,9226.75,5,5,5,555,5.0,Champions,True,False,False
+88,13,36,10038.97,5,5,5,555,5.0,Champions,True,False,False
+89,15,29,7935.29,5,5,5,555,5.0,Champions,True,False,False
+90,45,35,9906.289999999999,5,5,5,555,5.0,Champions,True,False,False
+91,30,38,11000.85,5,5,5,555,5.0,Champions,True,False,False
+92,19,38,11454.64,5,5,5,555,5.0,Champions,True,False,False
+93,6,33,9925.26,5,5,5,555,5.0,Champions,True,False,False
+94,64,16,4631.04,4,4,5,445,4.333333333333333,Champions,True,False,False
+95,26,33,11896.04,5,5,5,555,5.0,Champions,True,False,False
+96,28,31,8877.7,5,5,5,555,5.0,Champions,True,False,False
+97,14,21,6640.67,5,5,5,555,5.0,Champions,True,False,False
+98,23,23,5494.83,5,5,5,555,5.0,Champions,True,False,False
+99,590,26,7781.13,2,5,5,255,4.0,About to Sleep,True,True,True
+100,33,32,9957.22,5,5,5,555,5.0,Champions,True,False,False
+101,48,20,6376.9,5,5,5,555,5.0,Champions,True,False,False
+102,30,36,10421.15,5,5,5,555,5.0,Champions,True,False,False
+103,54,18,5614.83,5,4,5,545,4.666666666666667,Champions,True,False,False
+104,10,39,13155.01,5,5,5,555,5.0,Champions,True,False,False
+105,63,23,7241.06,4,5,5,455,4.666666666666667,Champions,True,False,False
+106,7,32,10056.86,5,5,5,555,5.0,Champions,True,False,False
+107,27,37,10520.85,5,5,5,555,5.0,Champions,True,False,False
+108,54,38,11099.99,5,5,5,555,5.0,Champions,True,False,False
+109,15,26,6545.11,5,5,5,555,5.0,Champions,True,False,False
+110,25,29,8931.91,5,5,5,555,5.0,Champions,True,False,False
+111,27,21,5771.49,5,5,5,555,5.0,Champions,True,False,False
+112,21,32,9869.9,5,5,5,555,5.0,Champions,True,False,False
+113,27,31,10366.65,5,5,5,555,5.0,Champions,True,False,False
+114,23,32,9776.210000000001,5,5,5,555,5.0,Champions,True,False,False
+115,32,20,6743.8099999999995,5,5,5,555,5.0,Champions,True,False,False
+116,40,31,9157.52,5,5,5,555,5.0,Champions,True,False,False
+117,20,40,11930.83,5,5,5,555,5.0,Champions,True,False,False
+118,14,34,8689.08,5,5,5,555,5.0,Champions,True,False,False
+119,41,22,5353.37,5,5,5,555,5.0,Champions,True,False,False
+120,46,18,5393.97,5,4,5,545,4.666666666666667,Champions,True,False,False
+121,18,33,10713.539999999999,5,5,5,555,5.0,Champions,True,False,False
+122,30,29,7108.92,5,5,5,555,5.0,Champions,True,False,False
+123,63,36,10988.25,4,5,5,455,4.666666666666667,Champions,True,False,False
+124,15,21,5285.06,5,5,5,555,5.0,Champions,True,False,False
+125,27,24,6909.610000000001,5,5,5,555,5.0,Champions,True,False,False
+126,47,23,7555.650000000001,5,5,5,555,5.0,Champions,True,False,False
+127,26,31,10172.59,5,5,5,555,5.0,Champions,True,False,False
+128,21,15,4063.92,5,4,5,545,4.666666666666667,Champions,True,False,False
+129,35,36,11095.96,5,5,5,555,5.0,Champions,True,False,False
+130,584,30,6985.25,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+131,588,22,5519.7,2,5,5,255,4.0,About to Sleep,True,True,True
+132,31,30,8097.15,5,5,5,555,5.0,Champions,True,False,False
+133,36,27,8388.78,5,5,5,555,5.0,Champions,True,False,False
+134,126,29,9322.67,4,5,5,455,4.666666666666667,Champions,True,False,False
+135,32,28,9378.19,5,5,5,555,5.0,Champions,True,False,False
+136,34,28,8133.58,5,5,5,555,5.0,Champions,True,False,False
+137,13,38,10831.56,5,5,5,555,5.0,Champions,True,False,False
+138,13,27,8147.150000000001,5,5,5,555,5.0,Champions,True,False,False
+139,26,37,9986.36,5,5,5,555,5.0,Champions,True,False,False
+140,589,35,9668.97,2,5,5,255,4.0,About to Sleep,True,True,True
+141,36,28,7009.18,5,5,5,555,5.0,Champions,True,False,False
+142,70,26,6488.33,4,5,5,455,4.666666666666667,Champions,True,False,False
+143,24,40,10252.47,5,5,5,555,5.0,Champions,True,False,False
+144,28,27,7170.13,5,5,5,555,5.0,Champions,True,False,False
+145,32,33,9665.26,5,5,5,555,5.0,Champions,True,False,False
+146,24,25,8139.9800000000005,5,5,5,555,5.0,Champions,True,False,False
+147,583,31,7889.400000000001,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+148,60,27,7674.76,4,5,5,455,4.666666666666667,Champions,True,False,False
+149,55,36,9649.65,5,5,5,555,5.0,Champions,True,False,False
+150,15,39,10921.6,5,5,5,555,5.0,Champions,True,False,False
+151,39,34,9963.15,5,5,5,555,5.0,Champions,True,False,False
+152,30,37,11940.24,5,5,5,555,5.0,Champions,True,False,False
+153,68,38,10819.74,4,5,5,455,4.666666666666667,Champions,True,False,False
+154,585,17,5465.31,3,4,5,345,4.0,Loyal Customers,True,False,False
+155,36,19,6025.27,5,5,5,555,5.0,Champions,True,False,False
+156,68,30,9546.99,4,5,5,455,4.666666666666667,Champions,True,False,False
+157,32,18,5452.06,5,4,5,545,4.666666666666667,Champions,True,False,False
+158,37,39,9828.68,5,5,5,555,5.0,Champions,True,False,False
+159,15,39,11872.15,5,5,5,555,5.0,Champions,True,False,False
+160,27,15,3988.3,5,4,5,545,4.666666666666667,Champions,True,False,False
+161,56,36,11424.16,5,5,5,555,5.0,Champions,True,False,False
+162,39,15,3132.74,5,4,5,545,4.666666666666667,Champions,True,False,False
+163,52,19,6258.84,5,5,5,555,5.0,Champions,True,False,False
+164,60,17,4319.03,4,4,5,445,4.333333333333333,Champions,True,False,False
+165,76,30,7945.22,4,5,5,455,4.666666666666667,Champions,True,False,False
+166,25,32,9083.82,5,5,5,555,5.0,Champions,True,False,False
+167,43,17,4701.31,5,4,5,545,4.666666666666667,Champions,True,False,False
+168,23,30,8580.53,5,5,5,555,5.0,Champions,True,False,False
+169,15,35,9045.2,5,5,5,555,5.0,Champions,True,False,False
+170,35,33,9877.34,5,5,5,555,5.0,Champions,True,False,False
+171,51,30,7217.5,5,5,5,555,5.0,Champions,True,False,False
+172,55,32,9132.46,5,5,5,555,5.0,Champions,True,False,False
+173,26,38,11229.38,5,5,5,555,5.0,Champions,True,False,False
+174,72,32,9390.43,4,5,5,455,4.666666666666667,Champions,True,False,False
+175,49,25,7755.58,5,5,5,555,5.0,Champions,True,False,False
+176,37,32,10070.68,5,5,5,555,5.0,Champions,True,False,False
+177,35,18,5696.96,5,4,5,545,4.666666666666667,Champions,True,False,False
+178,23,19,5438.04,5,5,5,555,5.0,Champions,True,False,False
+179,22,32,8426.14,5,5,5,555,5.0,Champions,True,False,False
+180,62,33,10731.36,4,5,5,455,4.666666666666667,Champions,True,False,False
+181,29,27,6029.35,5,5,5,555,5.0,Champions,True,False,False
+182,23,23,5722.35,5,5,5,555,5.0,Champions,True,False,False
+183,25,20,5566.45,5,5,5,555,5.0,Champions,True,False,False
+184,37,40,11323.55,5,5,5,555,5.0,Champions,True,False,False
+185,41,38,11662.53,5,5,5,555,5.0,Champions,True,False,False
+186,39,35,9604.31,5,5,5,555,5.0,Champions,True,False,False
+187,31,31,9644.39,5,5,5,555,5.0,Champions,True,False,False
+188,67,30,8805.14,4,5,5,455,4.666666666666667,Champions,True,False,False
+189,29,32,9555.91,5,5,5,555,5.0,Champions,True,False,False
+190,583,17,4636.11,3,4,5,345,4.0,Loyal Customers,True,False,False
+191,44,35,10102.880000000001,5,5,5,555,5.0,Champions,True,False,False
+192,35,34,10372.72,5,5,5,555,5.0,Champions,True,False,False
+193,71,17,4040.08,4,4,5,445,4.333333333333333,Champions,True,False,False
+194,18,16,4543.43,5,4,5,545,4.666666666666667,Champions,True,False,False
+195,30,21,6431.35,5,5,5,555,5.0,Champions,True,False,False
+196,588,25,6001.82,2,5,5,255,4.0,About to Sleep,True,True,True
+197,4,17,5552.68,5,4,5,545,4.666666666666667,Champions,True,False,False
+198,15,24,7071.79,5,5,5,555,5.0,Champions,True,False,False
+199,29,19,4630.45,5,5,5,555,5.0,Champions,True,False,False
+200,18,40,12426.69,5,5,5,555,5.0,Champions,True,False,False
+201,48,24,4602.38,5,5,5,555,5.0,Champions,True,False,False
+202,59,14,2844.61,5,4,5,545,4.666666666666667,Champions,True,False,False
+203,26,10,1623.02,5,3,4,534,4.0,Potential Loyalists,False,False,False
+204,32,14,2504.44,5,4,4,544,4.333333333333333,Champions,False,False,False
+205,21,14,2755.08,5,4,4,544,4.333333333333333,Champions,False,False,False
+206,42,11,1614.7,5,3,4,534,4.0,Potential Loyalists,False,False,False
+207,27,13,1707.75,5,4,4,544,4.333333333333333,Champions,False,False,False
+208,15,25,4311.88,5,5,5,555,5.0,Champions,True,False,False
+209,33,22,3952.98,5,5,5,555,5.0,Champions,True,False,False
+210,107,15,3032.18,4,4,5,445,4.333333333333333,Champions,True,False,False
+211,59,12,2269.34,5,4,4,544,4.333333333333333,Champions,False,False,False
+212,10,25,3846.01,5,5,5,555,5.0,Champions,True,False,False
+213,101,19,3209.2999999999997,4,5,5,455,4.666666666666667,Champions,True,False,False
+214,149,13,2872.61,4,4,5,445,4.333333333333333,Champions,True,False,False
+215,39,23,4070.45,5,5,5,555,5.0,Champions,True,False,False
+216,61,25,4413.3,4,5,5,455,4.666666666666667,Champions,True,False,False
+217,60,20,2933.06,4,5,5,455,4.666666666666667,Champions,True,False,False
+218,582,19,3846.8900000000003,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+219,177,16,2806.87,4,4,4,444,4.0,Champions,False,False,False
+220,34,10,1759.9299999999998,5,3,4,534,4.0,Potential Loyalists,False,False,False
+221,31,15,2992.07,5,4,5,545,4.666666666666667,Champions,True,False,False
+222,85,25,3637.81,4,5,5,455,4.666666666666667,Champions,True,False,False
+223,113,12,1976.24,4,4,4,444,4.0,Champions,False,False,False
+224,8,24,4658.92,5,5,5,555,5.0,Champions,True,False,False
+225,134,12,1884.44,4,4,4,444,4.0,Champions,False,False,False
+226,44,13,2384.96,5,4,4,544,4.333333333333333,Champions,False,False,False
+227,53,25,4123.76,5,5,5,555,5.0,Champions,True,False,False
+228,40,21,3774.8,5,5,5,555,5.0,Champions,True,False,False
+229,34,18,3226.48,5,4,5,545,4.666666666666667,Champions,True,False,False
+230,44,23,4296.49,5,5,5,555,5.0,Champions,True,False,False
+231,62,19,3296.91,4,5,5,455,4.666666666666667,Champions,True,False,False
+232,610,10,1659.39,1,3,4,134,2.6666666666666665,At Risk,False,True,False
+233,20,12,2274.55,5,4,4,544,4.333333333333333,Champions,False,False,False
+234,585,15,2546.95,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+235,63,17,3240.65,4,4,5,445,4.333333333333333,Champions,True,False,False
+236,40,12,2011.8400000000001,5,4,4,544,4.333333333333333,Champions,False,False,False
+237,50,21,3726.62,5,5,5,555,5.0,Champions,True,False,False
+238,52,22,3739.63,5,5,5,555,5.0,Champions,True,False,False
+239,113,14,1933.93,4,4,4,444,4.0,Champions,False,False,False
+240,105,25,4687.12,4,5,5,455,4.666666666666667,Champions,True,False,False
+241,62,24,3662.45,4,5,5,455,4.666666666666667,Champions,True,False,False
+242,34,20,2646.17,5,5,4,554,4.666666666666667,Champions,False,False,False
+243,86,19,2913.7799999999997,4,5,5,455,4.666666666666667,Champions,True,False,False
+244,53,16,3315.16,5,4,5,545,4.666666666666667,Champions,True,False,False
+245,52,16,2727.8900000000003,5,4,4,544,4.333333333333333,Champions,False,False,False
+246,28,21,4152.83,5,5,5,555,5.0,Champions,True,False,False
+247,58,21,3669.29,5,5,5,555,5.0,Champions,True,False,False
+248,35,19,3503.1400000000003,5,5,5,555,5.0,Champions,True,False,False
+249,49,10,1652.88,5,3,4,534,4.0,Potential Loyalists,False,False,False
+250,6,10,2066.25,5,3,4,534,4.0,Potential Loyalists,False,False,False
+251,82,15,2462.94,4,4,4,444,4.0,Champions,False,False,False
+252,25,13,1900.99,5,4,4,544,4.333333333333333,Champions,False,False,False
+253,115,13,2338.6400000000003,4,4,4,444,4.0,Champions,False,False,False
+254,15,19,3146.97,5,5,5,555,5.0,Champions,True,False,False
+255,44,25,4788.23,5,5,5,555,5.0,Champions,True,False,False
+256,36,23,4111.13,5,5,5,555,5.0,Champions,True,False,False
+257,54,18,3118.43,5,4,5,545,4.666666666666667,Champions,True,False,False
+258,25,19,3595.04,5,5,5,555,5.0,Champions,True,False,False
+259,117,16,2730.99,4,4,4,444,4.0,Champions,False,False,False
+260,88,21,3641.0499999999997,4,5,5,455,4.666666666666667,Champions,True,False,False
+261,36,14,2911.05,5,4,5,545,4.666666666666667,Champions,True,False,False
+262,9,19,3275.06,5,5,5,555,5.0,Champions,True,False,False
+263,53,20,3484.14,5,5,5,555,5.0,Champions,True,False,False
+264,581,13,2068.94,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+265,74,13,2271.05,4,4,4,444,4.0,Champions,False,False,False
+266,595,21,3392.34,2,5,5,255,4.0,About to Sleep,True,True,True
+267,25,15,2851.47,5,4,5,545,4.666666666666667,Champions,True,False,False
+268,77,10,1620.1599999999999,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+269,82,11,2345.37,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+270,70,10,1636.63,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+271,24,22,4046.89,5,5,5,555,5.0,Champions,True,False,False
+272,58,23,4521.4,5,5,5,555,5.0,Champions,True,False,False
+273,158,22,4093.62,4,5,5,455,4.666666666666667,Champions,True,False,False
+274,583,18,3304.35,3,4,5,345,4.0,Loyal Customers,True,False,False
+275,41,24,4124.97,5,5,5,555,5.0,Champions,True,False,False
+276,87,20,2768.7599999999998,4,5,4,454,4.333333333333333,Champions,False,False,False
+277,59,17,2798.73,5,4,4,544,4.333333333333333,Champions,False,False,False
+278,65,16,2360.46,4,4,4,444,4.0,Champions,False,False,False
+279,587,21,3477.62,2,5,5,255,4.0,About to Sleep,True,True,True
+280,67,16,2656.2200000000003,4,4,4,444,4.0,Champions,False,False,False
+281,49,14,2572.28,5,4,4,544,4.333333333333333,Champions,False,False,False
+282,157,13,1895.06,4,4,4,444,4.0,Champions,False,False,False
+283,36,23,3698.03,5,5,5,555,5.0,Champions,True,False,False
+284,146,19,3939.9700000000003,4,5,5,455,4.666666666666667,Champions,True,False,False
+285,25,19,3693.75,5,5,5,555,5.0,Champions,True,False,False
+286,55,23,4280.37,5,5,5,555,5.0,Champions,True,False,False
+287,39,15,3004.91,5,4,5,545,4.666666666666667,Champions,True,False,False
+288,587,11,2246.63,2,3,4,234,3.0,About to Sleep,False,True,False
+289,582,16,2390.3,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+290,108,10,1597.43,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+291,65,24,4749.89,4,5,5,455,4.666666666666667,Champions,True,False,False
+292,43,17,2944.5899999999997,5,4,5,545,4.666666666666667,Champions,True,False,False
+293,104,15,2178.2799999999997,4,4,4,444,4.0,Champions,False,False,False
+294,20,17,2289.29,5,4,4,544,4.333333333333333,Champions,False,False,False
+295,592,10,1975.03,2,3,4,234,3.0,About to Sleep,False,True,False
+296,59,20,3341.23,5,5,5,555,5.0,Champions,True,False,False
+297,48,21,3872.51,5,5,5,555,5.0,Champions,True,False,False
+298,48,20,3714.73,5,5,5,555,5.0,Champions,True,False,False
+299,594,19,2685.13,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+300,66,12,2171.0,4,4,4,444,4.0,Champions,False,False,False
+301,585,17,2175.1,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+302,18,25,4464.5,5,5,5,555,5.0,Champions,True,False,False
+303,71,19,3946.19,4,5,5,455,4.666666666666667,Champions,True,False,False
+304,11,13,2453.25,5,4,4,544,4.333333333333333,Champions,False,False,False
+305,588,22,3826.3199999999997,2,5,5,255,4.0,About to Sleep,True,True,True
+306,23,25,3739.35,5,5,5,555,5.0,Champions,True,False,False
+307,36,23,3903.67,5,5,5,555,5.0,Champions,True,False,False
+308,16,11,2001.21,5,3,4,534,4.0,Potential Loyalists,False,False,False
+309,46,22,4574.37,5,5,5,555,5.0,Champions,True,False,False
+310,151,16,2792.48,4,4,4,444,4.0,Champions,False,False,False
+311,63,13,2585.0299999999997,4,4,4,444,4.0,Champions,False,False,False
+312,28,25,4164.349999999999,5,5,5,555,5.0,Champions,True,False,False
+313,42,23,4214.13,5,5,5,555,5.0,Champions,True,False,False
+314,588,25,4143.73,2,5,5,255,4.0,About to Sleep,True,True,True
+315,222,12,2297.32,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+316,44,22,2885.47,5,5,5,555,5.0,Champions,True,False,False
+317,68,14,2110.19,4,4,4,444,4.0,Champions,False,False,False
+318,64,18,3361.73,4,4,5,445,4.333333333333333,Champions,True,False,False
+319,53,12,1936.98,5,4,4,544,4.333333333333333,Champions,False,False,False
+320,55,15,2573.24,5,4,4,544,4.333333333333333,Champions,False,False,False
+321,6,25,4027.65,5,5,5,555,5.0,Champions,True,False,False
+322,32,23,4145.4800000000005,5,5,5,555,5.0,Champions,True,False,False
+323,18,25,3882.34,5,5,5,555,5.0,Champions,True,False,False
+324,42,14,2947.73,5,4,5,545,4.666666666666667,Champions,True,False,False
+325,21,18,2525.55,5,4,4,544,4.333333333333333,Champions,False,False,False
+326,21,15,2753.79,5,4,4,544,4.333333333333333,Champions,False,False,False
+327,52,15,2729.02,5,4,4,544,4.333333333333333,Champions,False,False,False
+328,36,19,3646.5699999999997,5,5,5,555,5.0,Champions,True,False,False
+329,83,12,2026.41,4,4,4,444,4.0,Champions,False,False,False
+330,118,18,2875.54,4,4,5,445,4.333333333333333,Champions,True,False,False
+331,184,22,4120.11,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+332,88,24,3509.0,4,5,5,455,4.666666666666667,Champions,True,False,False
+333,91,11,1424.8600000000001,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+334,596,10,1888.53,2,3,4,234,3.0,About to Sleep,False,True,False
+335,56,17,3259.89,5,4,5,545,4.666666666666667,Champions,True,False,False
+336,182,12,1942.2,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+337,11,18,2279.39,5,4,4,544,4.333333333333333,Champions,False,False,False
+338,45,18,2897.73,5,4,5,545,4.666666666666667,Champions,True,False,False
+339,50,19,3602.04,5,5,5,555,5.0,Champions,True,False,False
+340,85,15,2990.84,4,4,5,445,4.333333333333333,Champions,True,False,False
+341,64,22,3929.81,4,5,5,455,4.666666666666667,Champions,True,False,False
+342,132,22,3221.6,4,5,5,455,4.666666666666667,Champions,True,False,False
+343,99,22,4498.76,4,5,5,455,4.666666666666667,Champions,True,False,False
+344,50,20,3744.0099999999998,5,5,5,555,5.0,Champions,True,False,False
+345,55,18,3082.34,5,4,5,545,4.666666666666667,Champions,True,False,False
+346,111,24,4086.08,4,5,5,455,4.666666666666667,Champions,True,False,False
+347,47,25,4435.3,5,5,5,555,5.0,Champions,True,False,False
+348,583,23,3731.52,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+349,114,12,1711.44,4,4,4,444,4.0,Champions,False,False,False
+350,86,20,3247.55,4,5,5,455,4.666666666666667,Champions,True,False,False
+351,60,19,2956.8900000000003,4,5,5,455,4.666666666666667,Champions,True,False,False
+352,612,10,1237.71,1,3,3,133,2.3333333333333335,Lost,False,False,False
+353,29,22,3119.93,5,5,5,555,5.0,Champions,True,False,False
+354,141,13,2301.19,4,4,4,444,4.0,Champions,False,False,False
+355,135,10,1704.3,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+356,29,18,2683.5899999999997,5,4,4,544,4.333333333333333,Champions,False,False,False
+357,71,15,2431.7,4,4,4,444,4.0,Champions,False,False,False
+358,53,10,1196.97,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+359,42,24,3369.53,5,5,5,555,5.0,Champions,True,False,False
+360,601,13,2359.24,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+361,32,15,2810.14,5,4,4,544,4.333333333333333,Champions,False,False,False
+362,40,22,3315.84,5,5,5,555,5.0,Champions,True,False,False
+363,23,23,4497.86,5,5,5,555,5.0,Champions,True,False,False
+364,124,14,2155.9,4,4,4,444,4.0,Champions,False,False,False
+365,52,15,2930.78,5,4,5,545,4.666666666666667,Champions,True,False,False
+366,78,22,3514.11,4,5,5,455,4.666666666666667,Champions,True,False,False
+367,53,18,3697.25,5,4,5,545,4.666666666666667,Champions,True,False,False
+368,29,25,4348.0599999999995,5,5,5,555,5.0,Champions,True,False,False
+369,36,15,2596.9700000000003,5,4,4,544,4.333333333333333,Champions,False,False,False
+370,117,10,2133.19,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+371,50,11,1933.69,5,3,4,534,4.0,Potential Loyalists,False,False,False
+372,595,13,1896.6,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+373,25,17,2655.78,5,4,4,544,4.333333333333333,Champions,False,False,False
+374,592,12,2002.17,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+375,49,13,2299.31,5,4,4,544,4.333333333333333,Champions,False,False,False
+376,65,16,2070.63,4,4,4,444,4.0,Champions,False,False,False
+377,94,10,1649.84,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+378,11,24,4074.23,5,5,5,555,5.0,Champions,True,False,False
+379,54,14,2400.16,5,4,4,544,4.333333333333333,Champions,False,False,False
+380,16,15,2750.8,5,4,4,544,4.333333333333333,Champions,False,False,False
+381,46,13,2535.9700000000003,5,4,4,544,4.333333333333333,Champions,False,False,False
+382,45,25,4425.67,5,5,5,555,5.0,Champions,True,False,False
+383,43,21,3978.94,5,5,5,555,5.0,Champions,True,False,False
+384,74,11,1836.01,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+385,23,17,3174.8,5,4,5,545,4.666666666666667,Champions,True,False,False
+386,605,14,2797.09,1,4,4,144,3.0,At Risk,False,True,False
+387,591,18,3210.92,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+388,43,21,2637.21,5,5,4,554,4.666666666666667,Champions,False,False,False
+389,39,20,3455.89,5,5,5,555,5.0,Champions,True,False,False
+390,192,19,2729.32,3,5,4,354,4.0,Loyal Customers,False,False,False
+391,27,14,2014.1399999999999,5,4,4,544,4.333333333333333,Champions,False,False,False
+392,586,20,3780.95,2,5,5,255,4.0,About to Sleep,True,True,True
+393,44,19,3616.4,5,5,5,555,5.0,Champions,True,False,False
+394,83,17,2730.41,4,4,4,444,4.0,Champions,False,False,False
+395,71,25,3906.6,4,5,5,455,4.666666666666667,Champions,True,False,False
+396,602,13,1946.6,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+397,39,23,3164.54,5,5,5,555,5.0,Champions,True,False,False
+398,583,20,3856.1,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+399,60,20,3261.25,4,5,5,455,4.666666666666667,Champions,True,False,False
+400,12,12,2156.69,5,4,4,544,4.333333333333333,Champions,False,False,False
+401,44,24,3904.11,5,5,5,555,5.0,Champions,True,False,False
+402,48,25,4652.610000000001,5,5,5,555,5.0,Champions,True,False,False
+403,55,23,4155.45,5,5,5,555,5.0,Champions,True,False,False
+404,200,19,3369.04,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+405,601,17,2227.0,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+406,83,21,3203.39,4,5,5,455,4.666666666666667,Champions,True,False,False
+407,25,23,4760.650000000001,5,5,5,555,5.0,Champions,True,False,False
+408,56,24,4607.06,5,5,5,555,5.0,Champions,True,False,False
+409,29,11,2035.03,5,3,4,534,4.0,Potential Loyalists,False,False,False
+410,158,18,3469.85,4,4,5,445,4.333333333333333,Champions,True,False,False
+411,72,25,4624.97,4,5,5,455,4.666666666666667,Champions,True,False,False
+412,20,11,1866.03,5,3,4,534,4.0,Potential Loyalists,False,False,False
+413,148,21,3570.7799999999997,4,5,5,455,4.666666666666667,Champions,True,False,False
+414,99,14,2827.06,4,4,4,444,4.0,Champions,False,False,False
+415,581,10,1496.84,3,3,4,334,3.3333333333333335,Promising,False,False,False
+416,57,13,2350.67,5,4,4,544,4.333333333333333,Champions,False,False,False
+417,25,22,4384.56,5,5,5,555,5.0,Champions,True,False,False
+418,98,12,2248.54,4,4,4,444,4.0,Champions,False,False,False
+419,60,21,3936.82,4,5,5,455,4.666666666666667,Champions,True,False,False
+420,39,19,3186.56,5,5,5,555,5.0,Champions,True,False,False
+421,10,25,4698.63,5,5,5,555,5.0,Champions,True,False,False
+422,38,11,2113.44,5,3,4,534,4.0,Potential Loyalists,False,False,False
+423,70,19,3787.78,4,5,5,455,4.666666666666667,Champions,True,False,False
+424,45,25,4538.02,5,5,5,555,5.0,Champions,True,False,False
+425,59,18,2667.09,5,4,4,544,4.333333333333333,Champions,False,False,False
+426,3,22,3569.28,5,5,5,555,5.0,Champions,True,False,False
+427,108,11,1568.57,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+428,71,10,2326.9,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+429,49,19,3752.0899999999997,5,5,5,555,5.0,Champions,True,False,False
+430,50,19,2470.73,5,5,4,554,4.666666666666667,Champions,False,False,False
+431,37,23,3939.7799999999997,5,5,5,555,5.0,Champions,True,False,False
+432,27,21,3713.34,5,5,5,555,5.0,Champions,True,False,False
+433,13,25,4115.18,5,5,5,555,5.0,Champions,True,False,False
+434,55,17,3396.8,5,4,5,545,4.666666666666667,Champions,True,False,False
+435,139,10,1716.02,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+436,34,23,4082.8599999999997,5,5,5,555,5.0,Champions,True,False,False
+437,49,25,4630.33,5,5,5,555,5.0,Champions,True,False,False
+438,29,24,4177.55,5,5,5,555,5.0,Champions,True,False,False
+439,13,14,2447.08,5,4,4,544,4.333333333333333,Champions,False,False,False
+440,82,19,3239.95,4,5,5,455,4.666666666666667,Champions,True,False,False
+441,47,19,3257.48,5,5,5,555,5.0,Champions,True,False,False
+442,22,25,3597.06,5,5,5,555,5.0,Champions,True,False,False
+443,48,20,3256.28,5,5,5,555,5.0,Champions,True,False,False
+444,69,15,3052.22,4,4,5,445,4.333333333333333,Champions,True,False,False
+445,53,13,2242.19,5,4,4,544,4.333333333333333,Champions,False,False,False
+446,14,13,1736.15,5,4,4,544,4.333333333333333,Champions,False,False,False
+447,18,13,2002.38,5,4,4,544,4.333333333333333,Champions,False,False,False
+448,47,11,1827.67,5,3,4,534,4.0,Potential Loyalists,False,False,False
+449,53,17,3103.14,5,4,5,545,4.666666666666667,Champions,True,False,False
+450,51,17,3827.07,5,4,5,545,4.666666666666667,Champions,True,False,False
+451,65,20,3063.23,4,5,5,455,4.666666666666667,Champions,True,False,False
+452,97,19,4025.75,4,5,5,455,4.666666666666667,Champions,True,False,False
+453,113,11,2129.75,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+454,47,21,3809.04,5,5,5,555,5.0,Champions,True,False,False
+455,52,20,4174.19,5,5,5,555,5.0,Champions,True,False,False
+456,54,10,2012.67,5,3,4,534,4.0,Potential Loyalists,False,False,False
+457,75,22,4262.27,4,5,5,455,4.666666666666667,Champions,True,False,False
+458,57,14,2333.42,5,4,4,544,4.333333333333333,Champions,False,False,False
+459,43,14,2202.36,5,4,4,544,4.333333333333333,Champions,False,False,False
+460,117,22,3883.03,4,5,5,455,4.666666666666667,Champions,True,False,False
+461,45,12,1849.94,5,4,4,544,4.333333333333333,Champions,False,False,False
+462,52,25,4672.8,5,5,5,555,5.0,Champions,True,False,False
+463,585,22,3355.23,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+464,8,17,3184.14,5,4,5,545,4.666666666666667,Champions,True,False,False
+465,101,23,3955.62,4,5,5,455,4.666666666666667,Champions,True,False,False
+466,36,20,3856.18,5,5,5,555,5.0,Champions,True,False,False
+467,57,20,3118.12,5,5,5,555,5.0,Champions,True,False,False
+468,38,12,1850.42,5,4,4,544,4.333333333333333,Champions,False,False,False
+469,57,17,2390.25,5,4,4,544,4.333333333333333,Champions,False,False,False
+470,26,16,2975.48,5,4,5,545,4.666666666666667,Champions,True,False,False
+471,58,18,3417.9700000000003,5,4,5,545,4.666666666666667,Champions,True,False,False
+472,107,20,2516.66,4,5,4,454,4.333333333333333,Champions,False,False,False
+473,35,23,3637.1,5,5,5,555,5.0,Champions,True,False,False
+474,56,24,3729.38,5,5,5,555,5.0,Champions,True,False,False
+475,31,18,2910.91,5,4,5,545,4.666666666666667,Champions,True,False,False
+476,67,14,2772.04,4,4,4,444,4.0,Champions,False,False,False
+477,54,25,4262.91,5,5,5,555,5.0,Champions,True,False,False
+478,74,17,2618.02,4,4,4,444,4.0,Champions,False,False,False
+479,582,25,4383.91,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+480,115,10,2024.0700000000002,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+481,593,18,3117.33,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+482,61,16,2705.01,4,4,4,444,4.0,Champions,False,False,False
+483,14,10,1513.91,5,3,4,534,4.0,Potential Loyalists,False,False,False
+484,77,11,1832.43,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+485,51,20,3217.99,5,5,5,555,5.0,Champions,True,False,False
+486,49,22,4235.59,5,5,5,555,5.0,Champions,True,False,False
+487,57,24,5205.95,5,5,5,555,5.0,Champions,True,False,False
+488,83,20,3394.17,4,5,5,455,4.666666666666667,Champions,True,False,False
+489,614,23,4125.78,1,5,5,155,3.6666666666666665,At Risk,True,True,True
+490,126,13,2217.31,4,4,4,444,4.0,Champions,False,False,False
+491,80,14,2352.72,4,4,4,444,4.0,Champions,False,False,False
+492,593,11,2286.48,2,3,4,234,3.0,About to Sleep,False,True,False
+493,165,25,4392.91,4,5,5,455,4.666666666666667,Champions,True,False,False
+494,31,19,3211.8,5,5,5,555,5.0,Champions,True,False,False
+495,90,10,1739.96,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+496,56,11,1692.49,5,3,4,534,4.0,Potential Loyalists,False,False,False
+497,601,25,3435.7599999999998,2,5,5,255,4.0,About to Sleep,True,True,True
+498,173,19,3765.66,4,5,5,455,4.666666666666667,Champions,True,False,False
+499,12,22,4192.63,5,5,5,555,5.0,Champions,True,False,False
+500,35,10,1773.5,5,3,4,534,4.0,Potential Loyalists,False,False,False
+501,183,8,911.55,3,3,3,333,3.0,Promising,False,False,False
+502,71,10,1050.03,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+503,82,6,861.51,4,2,3,423,3.0,Potential Loyalists,False,False,False
+504,592,11,1171.98,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+505,602,12,1365.23,2,4,3,243,3.0,About to Sleep,False,True,False
+506,584,14,1018.24,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+507,36,13,1905.68,5,4,4,544,4.333333333333333,Champions,False,False,False
+508,59,7,657.9,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+509,127,12,1370.69,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+510,601,10,924.25,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+511,589,15,1500.0,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+512,79,14,1364.82,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+513,56,11,1087.94,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+514,15,14,1283.69,5,4,3,543,4.0,Loyal Customers,False,False,False
+515,596,7,862.03,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+516,67,7,977.66,4,2,3,423,3.0,Potential Loyalists,False,False,False
+517,145,9,1081.31,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+518,67,14,1844.3,4,4,4,444,4.0,Champions,False,False,False
+519,152,9,961.5699999999999,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+520,127,11,1864.3700000000001,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+521,84,9,840.5500000000001,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+522,591,9,1215.3,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+523,613,14,1288.44,1,4,3,143,2.6666666666666665,At Risk,False,True,False
+524,151,14,1766.53,4,4,4,444,4.0,Champions,False,False,False
+525,58,6,664.98,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+526,141,8,618.14,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+527,33,8,812.29,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+528,598,14,1541.77,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+529,114,11,1430.73,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+530,74,6,425.25,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+531,26,15,1563.74,5,4,4,544,4.333333333333333,Champions,False,False,False
+532,197,9,1354.32,3,3,3,333,3.0,Promising,False,False,False
+533,157,11,1530.58,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+534,604,5,547.19,1,2,3,123,2.0,Hibernating,False,True,False
+535,220,6,756.75,3,2,3,323,2.6666666666666665,Promising,False,False,False
+536,597,11,1432.76,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+537,582,14,1249.1200000000001,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+538,81,5,704.81,4,2,3,423,3.0,Potential Loyalists,False,False,False
+539,47,15,1607.67,5,4,4,544,4.333333333333333,Champions,False,False,False
+540,112,15,1560.5,4,4,4,444,4.0,Champions,False,False,False
+541,619,7,645.23,1,2,3,123,2.0,Hibernating,False,True,False
+542,602,6,786.4300000000001,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+543,110,5,427.15999999999997,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+544,636,6,463.33,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+545,592,6,509.06,2,2,2,222,2.0,About to Sleep,False,True,False
+546,590,12,1291.99,2,4,3,243,3.0,About to Sleep,False,True,False
+547,85,5,874.15,4,2,3,423,3.0,Potential Loyalists,False,False,False
+548,53,9,1112.81,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+549,318,8,1147.51,3,3,3,333,3.0,Promising,False,False,False
+550,3,12,1235.1399999999999,5,4,3,543,4.0,Loyal Customers,False,False,False
+551,199,7,631.28,3,2,3,323,2.6666666666666665,Promising,False,False,False
+552,47,8,1048.55,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+553,196,13,997.8100000000001,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+554,60,14,1712.7,4,4,4,444,4.0,Champions,False,False,False
+555,88,5,595.82,4,2,3,423,3.0,Potential Loyalists,False,False,False
+556,73,15,1891.6399999999999,4,4,4,444,4.0,Champions,False,False,False
+557,589,5,568.97,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+558,50,10,1158.3700000000001,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+559,592,11,1017.54,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+560,86,6,575.56,4,2,3,423,3.0,Potential Loyalists,False,False,False
+561,107,14,1612.69,4,4,4,444,4.0,Champions,False,False,False
+562,660,5,547.34,1,2,3,123,2.0,Hibernating,False,True,False
+563,107,15,2018.89,4,4,4,444,4.0,Champions,False,False,False
+564,94,10,1002.08,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+565,212,5,506.15999999999997,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+566,145,6,996.63,4,2,3,423,3.0,Potential Loyalists,False,False,False
+567,586,15,1405.34,2,4,3,243,3.0,About to Sleep,False,True,False
+568,616,14,1415.39,1,4,3,143,2.6666666666666665,At Risk,False,True,False
+569,313,7,702.14,3,2,3,323,2.6666666666666665,Promising,False,False,False
+570,150,13,1335.99,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+571,167,11,1124.66,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+572,611,11,1019.6,1,3,3,133,2.3333333333333335,Lost,False,False,False
+573,583,15,1621.48,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+574,586,12,1358.0,2,4,3,243,3.0,About to Sleep,False,True,False
+575,584,9,929.8299999999999,3,3,3,333,3.0,Promising,False,False,False
+576,116,6,505.34999999999997,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+577,587,8,1056.55,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+578,97,12,1486.76,4,4,4,444,4.0,Champions,False,False,False
+579,585,12,1266.3,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+580,57,8,845.45,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+581,581,9,1124.3,3,3,3,333,3.0,Promising,False,False,False
+582,321,5,533.9399999999999,3,2,3,323,2.6666666666666665,Promising,False,False,False
+583,87,15,1593.09,4,4,4,444,4.0,Champions,False,False,False
+584,96,12,1143.25,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+585,76,13,1021.74,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+586,601,9,1264.65,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+587,50,9,1108.05,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+588,62,7,778.9,4,2,3,423,3.0,Potential Loyalists,False,False,False
+589,591,9,687.51,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+590,589,14,1319.55,2,4,3,243,3.0,About to Sleep,False,True,False
+591,581,10,1218.93,3,3,3,333,3.0,Promising,False,False,False
+592,593,13,1373.64,2,4,3,243,3.0,About to Sleep,False,True,False
+593,67,14,1574.12,4,4,4,444,4.0,Champions,False,False,False
+594,593,6,806.87,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+595,479,6,599.36,3,2,3,323,2.6666666666666665,Promising,False,False,False
+596,91,13,1869.28,4,4,4,444,4.0,Champions,False,False,False
+597,46,12,1341.52,5,4,3,543,4.0,Loyal Customers,False,False,False
+598,82,5,754.37,4,2,3,423,3.0,Potential Loyalists,False,False,False
+599,598,10,1150.37,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+600,123,9,882.37,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+601,601,5,382.37,2,2,2,222,2.0,About to Sleep,False,True,False
+602,114,8,1216.78,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+603,586,8,628.8000000000001,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+604,181,5,664.8599999999999,4,2,3,423,3.0,Potential Loyalists,False,False,False
+605,26,14,1312.05,5,4,3,543,4.0,Loyal Customers,False,False,False
+606,627,12,1127.76,1,4,3,143,2.6666666666666665,At Risk,False,True,False
+607,58,13,1340.05,5,4,3,543,4.0,Loyal Customers,False,False,False
+608,8,12,1242.63,5,4,3,543,4.0,Loyal Customers,False,False,False
+609,583,13,1299.1499999999999,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+610,586,10,964.8499999999999,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+611,70,14,1759.24,4,4,4,444,4.0,Champions,False,False,False
+612,90,14,1731.14,4,4,4,444,4.0,Champions,False,False,False
+613,101,9,1350.02,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+614,221,5,428.37,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+615,59,14,2059.32,5,4,4,544,4.333333333333333,Champions,False,False,False
+616,56,15,1741.53,5,4,4,544,4.333333333333333,Champions,False,False,False
+617,65,7,683.22,4,2,3,423,3.0,Potential Loyalists,False,False,False
+618,582,11,984.49,3,3,3,333,3.0,Promising,False,False,False
+619,134,10,1453.02,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+620,106,14,1551.0900000000001,4,4,4,444,4.0,Champions,False,False,False
+621,593,12,1245.9299999999998,2,4,3,243,3.0,About to Sleep,False,True,False
+622,177,7,597.54,4,2,3,423,3.0,Potential Loyalists,False,False,False
+623,100,15,1580.32,4,4,4,444,4.0,Champions,False,False,False
+624,42,15,1478.64,5,4,4,544,4.333333333333333,Champions,False,False,False
+625,231,9,863.52,3,3,3,333,3.0,Promising,False,False,False
+626,69,6,712.74,4,2,3,423,3.0,Potential Loyalists,False,False,False
+627,582,12,1020.27,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+628,37,9,1015.78,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+629,58,8,753.26,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+630,74,13,1753.98,4,4,4,444,4.0,Champions,False,False,False
+631,591,9,958.56,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+632,29,15,1976.9499999999998,5,4,4,544,4.333333333333333,Champions,False,False,False
+633,133,6,744.27,4,2,3,423,3.0,Potential Loyalists,False,False,False
+634,585,15,1956.1,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+635,585,9,964.62,3,3,3,333,3.0,Promising,False,False,False
+636,655,9,1040.86,1,3,3,133,2.3333333333333335,Lost,False,False,False
+637,33,8,904.12,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+638,36,10,1322.6599999999999,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+639,97,6,516.36,4,2,3,423,3.0,Potential Loyalists,False,False,False
+640,172,8,700.67,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+641,107,11,1324.94,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+642,111,13,2020.9,4,4,4,444,4.0,Champions,False,False,False
+643,108,9,986.15,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+644,42,15,1998.0500000000002,5,4,4,544,4.333333333333333,Champions,False,False,False
+645,146,9,826.9,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+646,595,12,1569.63,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+647,179,11,1597.4,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+648,582,6,757.97,3,2,3,323,2.6666666666666665,Promising,False,False,False
+649,590,5,420.26,2,2,2,222,2.0,About to Sleep,False,True,False
+650,79,6,619.3,4,2,3,423,3.0,Potential Loyalists,False,False,False
+651,34,6,793.78,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+652,97,7,975.46,4,2,3,423,3.0,Potential Loyalists,False,False,False
+653,606,11,1009.55,1,3,3,133,2.3333333333333335,Lost,False,False,False
+654,228,8,1115.15,3,3,3,333,3.0,Promising,False,False,False
+655,60,13,1431.76,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+656,332,5,358.82,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+657,582,12,1276.09,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+658,49,7,996.99,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+659,48,15,1617.69,5,4,4,544,4.333333333333333,Champions,False,False,False
+660,25,10,1062.96,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+661,586,7,713.68,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+662,16,9,766.48,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+663,35,6,815.42,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+664,210,6,755.5,3,2,3,323,2.6666666666666665,Promising,False,False,False
+665,598,7,943.62,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+666,58,14,1519.81,5,4,4,544,4.333333333333333,Champions,False,False,False
+667,59,10,1272.62,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+668,604,6,822.5899999999999,1,2,3,123,2.0,Hibernating,False,True,False
+669,229,6,619.35,3,2,3,323,2.6666666666666665,Promising,False,False,False
+670,145,14,1484.27,4,4,4,444,4.0,Champions,False,False,False
+671,581,10,909.59,3,3,3,333,3.0,Promising,False,False,False
+672,593,14,1613.31,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+673,24,5,789.9,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+674,620,7,714.64,1,2,3,123,2.0,Hibernating,False,True,False
+675,596,12,1430.24,2,4,3,243,3.0,About to Sleep,False,True,False
+676,42,9,998.87,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+677,155,7,666.9300000000001,4,2,3,423,3.0,Potential Loyalists,False,False,False
+678,48,15,1752.44,5,4,4,544,4.333333333333333,Champions,False,False,False
+679,125,9,1137.54,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+680,84,5,834.62,4,2,3,423,3.0,Potential Loyalists,False,False,False
+681,47,15,2290.2400000000002,5,4,4,544,4.333333333333333,Champions,False,False,False
+682,69,11,793.1,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+683,153,11,1214.55,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+684,150,7,801.32,4,2,3,423,3.0,Potential Loyalists,False,False,False
+685,91,10,1005.66,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+686,78,11,1297.04,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+687,128,8,1076.6,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+688,114,9,876.2,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+689,68,12,1262.68,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+690,36,13,1694.77,5,4,4,544,4.333333333333333,Champions,False,False,False
+691,239,7,910.36,3,2,3,323,2.6666666666666665,Promising,False,False,False
+692,185,5,728.4300000000001,3,2,3,323,2.6666666666666665,Promising,False,False,False
+693,10,12,1276.02,5,4,3,543,4.0,Loyal Customers,False,False,False
+694,39,15,1815.37,5,4,4,544,4.333333333333333,Champions,False,False,False
+695,80,8,768.39,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+696,21,14,1842.8,5,4,4,544,4.333333333333333,Champions,False,False,False
+697,114,12,1216.78,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+698,101,9,1217.43,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+699,234,7,784.26,3,2,3,323,2.6666666666666665,Promising,False,False,False
+700,85,14,1415.32,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+701,48,13,1845.32,5,4,4,544,4.333333333333333,Champions,False,False,False
+702,153,14,1577.8,4,4,4,444,4.0,Champions,False,False,False
+703,587,13,1418.88,2,4,3,243,3.0,About to Sleep,False,True,False
+704,27,12,1212.46,5,4,3,543,4.0,Loyal Customers,False,False,False
+705,592,9,943.49,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+706,588,13,1276.15,2,4,3,243,3.0,About to Sleep,False,True,False
+707,238,12,1167.91,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+708,202,8,1071.71,3,3,3,333,3.0,Promising,False,False,False
+709,130,6,693.62,4,2,3,423,3.0,Potential Loyalists,False,False,False
+710,617,12,1145.3,1,4,3,143,2.6666666666666665,At Risk,False,True,False
+711,126,11,1546.48,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+712,76,9,1196.01,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+713,582,14,1580.1,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+714,587,15,1685.92,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+715,52,5,708.55,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+716,52,10,1488.83,5,3,4,534,4.0,Potential Loyalists,False,False,False
+717,180,12,1679.95,4,4,4,444,4.0,Champions,False,False,False
+718,89,5,761.3399999999999,4,2,3,423,3.0,Potential Loyalists,False,False,False
+719,29,14,1394.22,5,4,3,543,4.0,Loyal Customers,False,False,False
+720,81,15,1622.16,4,4,4,444,4.0,Champions,False,False,False
+721,594,9,1104.17,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+722,74,9,1168.11,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+723,595,15,1493.2,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+724,583,8,1053.64,3,3,3,333,3.0,Promising,False,False,False
+725,85,8,1091.87,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+726,43,7,754.65,5,2,3,523,3.3333333333333335,Potential Loyalists,False,False,False
+727,16,11,1080.7,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+728,75,11,1533.67,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+729,49,14,1565.6599999999999,5,4,4,544,4.333333333333333,Champions,False,False,False
+730,26,11,1094.96,5,3,3,533,3.6666666666666665,Potential Loyalists,False,False,False
+731,84,15,2088.39,4,4,4,444,4.0,Champions,False,False,False
+732,47,14,2070.63,5,4,4,544,4.333333333333333,Champions,False,False,False
+733,67,9,805.3,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+734,80,6,790.79,4,2,3,423,3.0,Potential Loyalists,False,False,False
+735,642,12,1247.96,1,4,3,143,2.6666666666666665,At Risk,False,True,False
+736,79,8,953.74,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+737,76,13,1498.84,4,4,4,444,4.0,Champions,False,False,False
+738,70,10,1426.81,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+739,185,11,1176.17,3,3,3,333,3.0,Promising,False,False,False
+740,148,7,799.3199999999999,4,2,3,423,3.0,Potential Loyalists,False,False,False
+741,275,5,707.77,3,2,3,323,2.6666666666666665,Promising,False,False,False
+742,252,9,1039.49,3,3,3,333,3.0,Promising,False,False,False
+743,91,8,1121.1200000000001,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+744,94,14,1607.33,4,4,4,444,4.0,Champions,False,False,False
+745,99,12,1373.37,4,4,3,443,3.6666666666666665,Loyal Customers,False,False,False
+746,44,12,1296.82,5,4,3,543,4.0,Loyal Customers,False,False,False
+747,117,13,1656.36,4,4,4,444,4.0,Champions,False,False,False
+748,148,7,685.87,4,2,3,423,3.0,Potential Loyalists,False,False,False
+749,584,12,1347.54,3,4,3,343,3.3333333333333335,Loyal Customers,False,False,False
+750,588,7,890.56,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+751,158,16,2259.7400000000002,4,4,4,444,4.0,Champions,False,False,False
+752,595,18,2588.48,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+753,594,19,2399.34,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+754,592,15,2578.12,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+755,153,13,2042.84,4,4,4,444,4.0,Champions,False,False,False
+756,584,19,2749.55,3,5,4,354,4.0,Loyal Customers,False,False,False
+757,586,10,1240.56,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+758,589,15,2111.62,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+759,90,15,2184.19,4,4,4,444,4.0,Champions,False,False,False
+760,583,8,939.28,3,3,3,333,3.0,Promising,False,False,False
+761,614,13,1893.2,1,4,4,144,3.0,At Risk,False,True,False
+762,153,12,1808.37,4,4,4,444,4.0,Champions,False,False,False
+763,641,8,1058.4,1,3,3,133,2.3333333333333335,Lost,False,False,False
+764,184,15,2661.59,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+765,321,11,1586.33,3,3,4,334,3.3333333333333335,Promising,False,False,False
+766,587,19,2262.56,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+767,119,16,2473.02,4,4,4,444,4.0,Champions,False,False,False
+768,589,12,1267.0,2,4,3,243,3.0,About to Sleep,False,True,False
+769,589,15,1935.45,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+770,602,12,1485.8600000000001,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+771,172,17,3043.04,4,4,5,445,4.333333333333333,Champions,True,False,False
+772,93,16,2382.07,4,4,4,444,4.0,Champions,False,False,False
+773,137,19,2177.7,4,5,4,454,4.333333333333333,Champions,False,False,False
+774,587,15,2057.87,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+775,274,13,1858.73,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+776,594,15,2353.56,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+777,138,13,1940.71,4,4,4,444,4.0,Champions,False,False,False
+778,584,19,2707.2400000000002,3,5,4,354,4.0,Loyal Customers,False,False,False
+779,589,9,1289.02,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+780,107,14,1905.1399999999999,4,4,4,444,4.0,Champions,False,False,False
+781,586,9,1080.95,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+782,179,15,2478.41,4,4,4,444,4.0,Champions,False,False,False
+783,142,16,2435.2,4,4,4,444,4.0,Champions,False,False,False
+784,591,10,1214.33,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+785,139,13,1834.54,4,4,4,444,4.0,Champions,False,False,False
+786,582,18,2139.5,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+787,197,8,1485.87,3,3,4,334,3.3333333333333335,Promising,False,False,False
+788,132,17,2798.93,4,4,4,444,4.0,Champions,False,False,False
+789,589,11,1438.76,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+790,594,8,1150.84,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+791,206,15,2528.7799999999997,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+792,167,11,1895.95,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+793,599,19,2998.77,2,5,5,255,4.0,About to Sleep,True,True,True
+794,587,13,2013.1399999999999,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+795,641,8,1271.26,1,3,3,133,2.3333333333333335,Lost,False,False,False
+796,585,18,2558.94,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+797,197,8,908.74,3,3,3,333,3.0,Promising,False,False,False
+798,581,18,2272.39,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+799,582,14,2482.27,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+800,586,10,1172.24,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+801,595,14,1782.55,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+802,590,20,2686.34,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+803,133,9,1221.54,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+804,603,13,2108.1,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+805,112,19,2657.0,4,5,4,454,4.333333333333333,Champions,False,False,False
+806,141,19,2890.03,4,5,5,455,4.666666666666667,Champions,True,False,False
+807,591,15,2305.42,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+808,79,20,3062.4,4,5,5,455,4.666666666666667,Champions,True,False,False
+809,141,10,1478.76,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+810,582,19,2212.92,3,5,4,354,4.0,Loyal Customers,False,False,False
+811,596,15,1647.02,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+812,228,13,1850.97,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+813,583,15,1849.19,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+814,585,16,1857.07,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+815,584,10,1706.81,3,3,4,334,3.3333333333333335,Promising,False,False,False
+816,598,19,2468.7599999999998,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+817,602,13,2051.54,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+818,586,19,2891.67,2,5,5,255,4.0,About to Sleep,True,True,True
+819,106,16,1856.47,4,4,4,444,4.0,Champions,False,False,False
+820,581,19,2641.04,3,5,4,354,4.0,Loyal Customers,False,False,False
+821,603,20,3027.86,2,5,5,255,4.0,About to Sleep,True,True,True
+822,178,20,2513.36,4,5,4,454,4.333333333333333,Champions,False,False,False
+823,99,19,2853.03,4,5,5,455,4.666666666666667,Champions,True,False,False
+824,91,14,2493.97,4,4,4,444,4.0,Champions,False,False,False
+825,588,20,2343.26,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+826,602,14,2165.91,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+827,590,17,2160.31,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+828,583,12,1693.23,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+829,150,13,1823.76,4,4,4,444,4.0,Champions,False,False,False
+830,129,19,3105.36,4,5,5,455,4.666666666666667,Champions,True,False,False
+831,586,14,2131.0299999999997,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+832,247,8,756.05,3,3,3,333,3.0,Promising,False,False,False
+833,587,16,2227.3,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+834,586,18,2860.19,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+835,631,11,1573.43,1,3,4,134,2.6666666666666665,At Risk,False,True,False
+836,583,11,1638.73,3,3,4,334,3.3333333333333335,Promising,False,False,False
+837,591,20,3132.28,2,5,5,255,4.0,About to Sleep,True,True,True
+838,172,12,1849.3600000000001,4,4,4,444,4.0,Champions,False,False,False
+839,141,10,1771.43,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+840,235,17,2837.06,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+841,634,14,1951.66,1,4,4,144,3.0,At Risk,False,True,False
+842,585,9,1413.6999999999998,3,3,3,333,3.0,Promising,False,False,False
+843,583,12,1537.6399999999999,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+844,592,19,2846.23,2,5,5,255,4.0,About to Sleep,True,True,True
+845,585,12,1879.68,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+846,589,19,3120.86,2,5,5,255,4.0,About to Sleep,True,True,True
+847,588,19,3002.05,2,5,5,255,4.0,About to Sleep,True,True,True
+848,596,17,2137.82,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+849,592,14,1900.95,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+850,588,9,1307.35,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+851,135,19,2838.32,4,5,4,454,4.333333333333333,Champions,False,False,False
+852,160,18,2639.43,4,4,4,444,4.0,Champions,False,False,False
+853,118,12,1812.4,4,4,4,444,4.0,Champions,False,False,False
+854,117,11,1739.68,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+855,125,16,2219.96,4,4,4,444,4.0,Champions,False,False,False
+856,611,16,2753.0299999999997,1,4,4,144,3.0,At Risk,False,True,False
+857,582,16,2254.78,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+858,96,14,1944.93,4,4,4,444,4.0,Champions,False,False,False
+859,591,18,2641.39,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+860,597,16,2275.37,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+861,584,20,2835.81,3,5,4,354,4.0,Loyal Customers,False,False,False
+862,186,15,2456.73,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+863,594,13,1507.95,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+864,91,12,1931.06,4,4,4,444,4.0,Champions,False,False,False
+865,593,19,2671.0,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+866,598,10,1384.99,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+867,584,15,1779.17,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+868,185,16,2702.99,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+869,594,13,2143.0,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+870,585,16,1975.02,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+871,594,9,1499.47,2,3,4,234,3.0,About to Sleep,False,True,False
+872,108,13,1949.18,4,4,4,444,4.0,Champions,False,False,False
+873,587,14,2191.18,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+874,595,14,2138.94,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+875,593,16,2386.44,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+876,171,12,1598.64,4,4,4,444,4.0,Champions,False,False,False
+877,599,13,1911.48,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+878,584,20,2850.86,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+879,586,12,2125.12,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+880,582,20,2781.24,3,5,4,354,4.0,Loyal Customers,False,False,False
+881,182,17,2171.81,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+882,584,16,2104.51,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+883,589,11,1775.08,2,3,4,234,3.0,About to Sleep,False,True,False
+884,239,12,1723.1200000000001,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+885,143,8,1372.99,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+886,585,8,1145.4,3,3,3,333,3.0,Promising,False,False,False
+887,589,10,1673.98,2,3,4,234,3.0,About to Sleep,False,True,False
+888,585,12,1634.83,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+889,594,10,1750.96,2,3,4,234,3.0,About to Sleep,False,True,False
+890,180,10,1765.01,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+891,130,17,2568.29,4,4,4,444,4.0,Champions,False,False,False
+892,590,19,2761.02,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+893,583,10,1341.69,3,3,3,333,3.0,Promising,False,False,False
+894,585,17,2532.89,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+895,160,17,2306.78,4,4,4,444,4.0,Champions,False,False,False
+896,588,14,1943.94,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+897,646,8,1343.32,1,3,3,133,2.3333333333333335,Lost,False,False,False
+898,157,17,2746.71,4,4,4,444,4.0,Champions,False,False,False
+899,584,20,2846.72,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+900,129,9,1437.78,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+901,587,11,1403.39,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+902,588,12,1533.39,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+903,160,19,2744.15,4,5,4,454,4.333333333333333,Champions,False,False,False
+904,79,18,3117.2200000000003,4,4,5,445,4.333333333333333,Champions,True,False,False
+905,596,10,1527.7,2,3,4,234,3.0,About to Sleep,False,True,False
+906,88,11,1830.04,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+907,585,13,1892.55,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+908,595,15,2563.69,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+909,67,14,2476.12,4,4,4,444,4.0,Champions,False,False,False
+910,602,17,2325.68,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+911,147,13,2002.74,4,4,4,444,4.0,Champions,False,False,False
+912,128,14,1940.9099999999999,4,4,4,444,4.0,Champions,False,False,False
+913,594,11,1612.9099999999999,2,3,4,234,3.0,About to Sleep,False,True,False
+914,590,15,2107.54,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+915,103,15,2463.83,4,4,4,444,4.0,Champions,False,False,False
+916,118,14,2422.62,4,4,4,444,4.0,Champions,False,False,False
+917,122,17,2969.85,4,4,5,445,4.333333333333333,Champions,True,False,False
+918,595,9,1266.58,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+919,589,11,1572.57,2,3,4,234,3.0,About to Sleep,False,True,False
+920,123,14,2096.66,4,4,4,444,4.0,Champions,False,False,False
+921,629,9,1252.44,1,3,3,133,2.3333333333333335,Lost,False,False,False
+922,591,18,2955.19,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+923,67,17,2334.1,4,4,4,444,4.0,Champions,False,False,False
+924,241,8,1105.24,3,3,3,333,3.0,Promising,False,False,False
+925,584,11,1996.12,3,3,4,334,3.3333333333333335,Promising,False,False,False
+926,585,20,3583.82,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+927,69,20,2709.11,4,5,4,454,4.333333333333333,Champions,False,False,False
+928,582,9,1289.58,3,3,3,333,3.0,Promising,False,False,False
+929,586,19,2301.96,2,5,4,254,3.6666666666666665,About to Sleep,False,True,False
+930,587,10,1185.5,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+931,594,17,2556.97,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+932,590,12,1753.32,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+933,590,12,1426.29,2,4,3,243,3.0,About to Sleep,False,True,False
+934,140,9,1097.12,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+935,164,10,1543.26,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+936,585,20,2768.18,3,5,4,354,4.0,Loyal Customers,False,False,False
+937,593,14,2074.83,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+938,203,9,1135.27,3,3,3,333,3.0,Promising,False,False,False
+939,116,17,2426.02,4,4,4,444,4.0,Champions,False,False,False
+940,592,16,2068.81,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+941,267,11,1398.04,3,3,3,333,3.0,Promising,False,False,False
+942,598,18,2816.83,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+943,611,9,1308.34,1,3,3,133,2.3333333333333335,Lost,False,False,False
+944,587,10,1716.17,2,3,4,234,3.0,About to Sleep,False,True,False
+945,148,10,1251.42,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+946,614,19,3080.73,1,5,5,155,3.6666666666666665,At Risk,True,True,True
+947,583,11,1903.18,3,3,4,334,3.3333333333333335,Promising,False,False,False
+948,581,19,2688.22,3,5,4,354,4.0,Loyal Customers,False,False,False
+949,132,10,1489.66,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+950,583,19,2555.15,3,5,4,354,4.0,Loyal Customers,False,False,False
+951,588,13,1700.22,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+952,137,9,1355.57,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+953,630,11,1398.41,1,3,3,133,2.3333333333333335,Lost,False,False,False
+954,113,18,2601.66,4,4,4,444,4.0,Champions,False,False,False
+955,96,17,2487.61,4,4,4,444,4.0,Champions,False,False,False
+956,582,19,2672.12,3,5,4,354,4.0,Loyal Customers,False,False,False
+957,126,10,1258.29,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+958,628,9,1419.8,1,3,3,133,2.3333333333333335,Lost,False,False,False
+959,608,9,1651.01,1,3,4,134,2.6666666666666665,At Risk,False,True,False
+960,588,15,2141.48,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+961,136,17,2895.2400000000002,4,4,5,445,4.333333333333333,Champions,True,False,False
+962,585,18,2304.52,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+963,581,20,2666.48,3,5,4,354,4.0,Loyal Customers,False,False,False
+964,234,11,1624.45,3,3,4,334,3.3333333333333335,Promising,False,False,False
+965,152,15,2301.91,4,4,4,444,4.0,Champions,False,False,False
+966,219,11,1433.18,3,3,3,333,3.0,Promising,False,False,False
+967,105,9,1411.02,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+968,157,12,2116.25,4,4,4,444,4.0,Champions,False,False,False
+969,83,19,2602.26,4,5,4,454,4.333333333333333,Champions,False,False,False
+970,587,15,2281.42,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+971,582,16,2837.33,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+972,585,20,2846.88,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+973,584,17,2518.94,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+974,645,9,1173.1,1,3,3,133,2.3333333333333335,Lost,False,False,False
+975,172,18,2624.73,4,4,4,444,4.0,Champions,False,False,False
+976,585,16,2435.93,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+977,584,20,2839.31,3,5,4,354,4.0,Loyal Customers,False,False,False
+978,597,11,1955.3,2,3,4,234,3.0,About to Sleep,False,True,False
+979,581,15,2091.09,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+980,585,19,2719.81,3,5,4,354,4.0,Loyal Customers,False,False,False
+981,132,13,2220.61,4,4,4,444,4.0,Champions,False,False,False
+982,584,9,1230.6699999999998,3,3,3,333,3.0,Promising,False,False,False
+983,100,16,2512.85,4,4,4,444,4.0,Champions,False,False,False
+984,586,15,2510.14,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+985,581,16,1930.99,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+986,589,15,2315.16,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+987,599,14,2196.82,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+988,586,15,1970.53,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+989,599,17,2490.62,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+990,591,10,1126.97,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+991,581,16,2431.6,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+992,154,9,1781.43,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+993,585,20,3148.67,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+994,158,19,2501.37,4,5,4,454,4.333333333333333,Champions,False,False,False
+995,606,15,1934.02,1,4,4,144,3.0,At Risk,False,True,False
+996,115,9,1637.9,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+997,581,19,3153.25,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+998,588,11,1676.27,2,3,4,234,3.0,About to Sleep,False,True,False
+999,591,12,1529.19,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1000,187,13,1956.1299999999999,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1001,604,10,1490.53,1,3,4,134,2.6666666666666665,At Risk,False,True,False
+1002,585,19,2840.48,3,5,5,355,4.333333333333333,Loyal Customers,True,False,False
+1003,379,9,1169.01,3,3,3,333,3.0,Promising,False,False,False
+1004,583,11,1480.3,3,3,4,334,3.3333333333333335,Promising,False,False,False
+1005,173,18,2844.13,4,4,5,445,4.333333333333333,Champions,True,False,False
+1006,636,9,1435.46,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1007,598,14,2201.99,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1008,584,13,2171.69,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1009,584,14,1992.4,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1010,585,12,1587.8,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1011,584,15,1903.14,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1012,141,17,2110.87,4,4,4,444,4.0,Champions,False,False,False
+1013,620,8,1139.21,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1014,603,11,1734.6499999999999,2,3,4,234,3.0,About to Sleep,False,True,False
+1015,134,13,2013.88,4,4,4,444,4.0,Champions,False,False,False
+1016,609,16,2266.4,1,4,4,144,3.0,At Risk,False,True,False
+1017,610,11,1675.46,1,3,4,134,2.6666666666666665,At Risk,False,True,False
+1018,593,17,2847.84,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+1019,627,9,1170.47,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1020,597,12,1887.38,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1021,612,13,1743.44,1,4,4,144,3.0,At Risk,False,True,False
+1022,581,15,2228.5,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1023,582,13,1687.33,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1024,98,17,2735.74,4,4,4,444,4.0,Champions,False,False,False
+1025,597,11,1702.8,2,3,4,234,3.0,About to Sleep,False,True,False
+1026,595,16,2459.81,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1027,597,11,1540.26,2,3,4,234,3.0,About to Sleep,False,True,False
+1028,589,18,3035.17,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+1029,175,15,1914.5900000000001,4,4,4,444,4.0,Champions,False,False,False
+1030,156,11,1407.57,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1031,602,11,1447.5,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1032,122,15,2261.13,4,4,4,444,4.0,Champions,False,False,False
+1033,152,10,1857.29,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+1034,604,9,1270.7,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1035,597,16,2206.23,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1036,113,20,2785.24,4,5,4,454,4.333333333333333,Champions,False,False,False
+1037,106,11,1691.1200000000001,4,3,4,434,3.6666666666666665,Potential Loyalists,False,False,False
+1038,597,10,1239.26,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1039,591,17,2501.77,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1040,602,18,2433.63,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1041,582,17,2653.63,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1042,164,8,1181.93,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1043,583,18,2549.94,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1044,592,10,1311.42,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1045,147,9,1337.51,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1046,584,11,1905.76,3,3,4,334,3.3333333333333335,Promising,False,False,False
+1047,587,13,1761.1399999999999,2,4,4,244,3.3333333333333335,About to Sleep,False,True,False
+1048,581,18,2532.56,3,4,4,344,3.6666666666666665,Loyal Customers,False,False,False
+1049,607,8,955.03,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1050,127,12,1572.25,4,4,4,444,4.0,Champions,False,False,False
+1051,594,6,520.38,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1052,217,10,1088.06,3,3,3,333,3.0,Promising,False,False,False
+1053,205,8,707.15,3,3,3,333,3.0,Promising,False,False,False
+1054,156,6,513.38,4,2,3,423,3.0,Potential Loyalists,False,False,False
+1055,596,9,655.23,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1056,665,3,229.01,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1057,596,7,555.75,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1058,589,10,1039.85,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1059,609,3,152.34,1,1,1,111,1.0,Hibernating,False,True,False
+1060,173,5,377.24,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1061,616,10,678.52,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1062,625,10,796.05,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1063,151,8,517.46,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1064,582,5,392.38,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1065,335,5,331.4,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1066,618,8,663.23,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1067,672,6,616.74,1,2,3,123,2.0,Hibernating,False,True,False
+1068,601,3,253.04,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1069,592,3,224.42000000000002,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1070,700,3,283.95,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1071,655,7,525.27,1,2,3,123,2.0,Hibernating,False,True,False
+1072,659,4,385.81,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1073,214,4,292.16,3,1,2,312,2.0,Other,False,False,False
+1074,234,5,478.8,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1075,587,10,754.7,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1076,606,9,933.01,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1077,612,9,647.38,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1078,617,8,712.76,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1079,712,3,313.62,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1080,598,9,933.71,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1081,587,10,653.98,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1082,610,6,613.6800000000001,1,2,3,123,2.0,Hibernating,False,True,False
+1083,588,6,401.86,2,2,2,222,2.0,About to Sleep,False,True,False
+1084,305,9,778.3199999999999,3,3,3,333,3.0,Promising,False,False,False
+1085,654,5,197.34,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1086,372,3,118.08,3,1,1,311,1.6666666666666667,Other,False,False,False
+1087,287,7,614.78,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1088,597,9,662.17,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1089,298,3,261.84999999999997,3,1,2,312,2.0,Other,False,False,False
+1090,630,8,695.24,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1091,169,8,665.99,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1092,597,10,782.9599999999999,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1093,590,8,786.84,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1094,190,7,674.82,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1095,581,10,767.1700000000001,3,3,3,333,3.0,Promising,False,False,False
+1096,616,6,437.86,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1097,385,7,588.14,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1098,630,9,739.41,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1099,480,5,423.49,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1100,615,7,537.44,1,2,3,123,2.0,Hibernating,False,True,False
+1101,599,7,538.96,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1102,609,5,414.48,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1103,640,3,271.18,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1104,598,7,609.48,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1105,626,7,553.14,1,2,3,123,2.0,Hibernating,False,True,False
+1106,590,9,527.4200000000001,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1107,249,5,439.69,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1108,588,6,447.59,2,2,2,222,2.0,About to Sleep,False,True,False
+1109,264,8,804.51,3,3,3,333,3.0,Promising,False,False,False
+1110,587,4,345.65,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1111,587,8,717.25,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1112,642,3,291.38,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1113,603,8,769.63,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1114,306,7,555.22,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1115,602,5,314.27000000000004,2,2,2,222,2.0,About to Sleep,False,True,False
+1116,675,7,841.81,1,2,3,123,2.0,Hibernating,False,True,False
+1117,645,4,283.78999999999996,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1118,636,3,133.32,1,1,1,111,1.0,Hibernating,False,True,False
+1119,592,7,581.25,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1120,617,5,433.2,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1121,613,6,458.79,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1122,334,4,310.19,3,1,2,312,2.0,Other,False,False,False
+1123,660,9,591.05,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1124,616,6,561.99,1,2,3,123,2.0,Hibernating,False,True,False
+1125,218,4,320.2,3,1,2,312,2.0,Other,False,False,False
+1126,599,6,377.96999999999997,2,2,2,222,2.0,About to Sleep,False,True,False
+1127,597,10,769.74,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1128,157,10,997.31,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1129,612,9,906.96,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1130,325,9,845.16,3,3,3,333,3.0,Promising,False,False,False
+1131,639,5,454.55,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1132,582,8,653.38,3,3,3,333,3.0,Promising,False,False,False
+1133,626,4,322.43,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1134,587,8,591.05,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1135,601,8,707.53,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1136,589,9,650.9200000000001,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1137,252,3,273.38,3,1,2,312,2.0,Other,False,False,False
+1138,583,10,1047.49,3,3,3,333,3.0,Promising,False,False,False
+1139,590,7,830.5999999999999,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1140,603,9,666.12,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1141,627,3,236.70999999999998,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1142,220,4,342.68,3,1,2,312,2.0,Other,False,False,False
+1143,233,10,801.77,3,3,3,333,3.0,Promising,False,False,False
+1144,590,6,603.4,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1145,603,10,1066.8799999999999,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1146,617,7,578.33,1,2,3,123,2.0,Hibernating,False,True,False
+1147,627,3,195.62,1,1,1,111,1.0,Hibernating,False,True,False
+1148,599,3,213.53,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1149,590,10,850.8,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1150,648,4,224.86,1,1,1,111,1.0,Hibernating,False,True,False
+1151,592,6,482.98,2,2,2,222,2.0,About to Sleep,False,True,False
+1152,600,5,320.83000000000004,2,2,2,222,2.0,About to Sleep,False,True,False
+1153,590,8,709.22,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1154,213,5,371.6,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1155,621,7,629.26,1,2,3,123,2.0,Hibernating,False,True,False
+1156,651,10,739.19,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1157,635,8,636.02,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1158,630,5,446.12,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1159,340,5,410.13,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1160,588,3,327.04999999999995,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1161,590,10,781.6500000000001,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1162,245,6,449.07,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1163,624,3,246.74,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1164,168,7,614.78,4,2,3,423,3.0,Potential Loyalists,False,False,False
+1165,257,8,665.13,3,3,3,333,3.0,Promising,False,False,False
+1166,212,4,316.03000000000003,3,1,2,312,2.0,Other,False,False,False
+1167,325,8,729.69,3,3,3,333,3.0,Promising,False,False,False
+1168,584,10,957.9300000000001,3,3,3,333,3.0,Promising,False,False,False
+1169,602,4,370.89000000000004,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1170,596,5,500.75,2,2,2,222,2.0,About to Sleep,False,True,False
+1171,583,8,729.45,3,3,3,333,3.0,Promising,False,False,False
+1172,604,3,334.02,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1173,652,4,343.65,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1174,261,8,809.97,3,3,3,333,3.0,Promising,False,False,False
+1175,287,7,784.38,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1176,598,9,643.18,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1177,603,8,673.18,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1178,670,4,358.53,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1179,581,8,653.87,3,3,3,333,3.0,Promising,False,False,False
+1180,600,4,284.79,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1181,588,10,1020.4200000000001,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1182,601,10,790.52,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1183,584,10,768.51,3,3,3,333,3.0,Promising,False,False,False
+1184,606,6,575.08,1,2,3,123,2.0,Hibernating,False,True,False
+1185,589,6,556.54,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1186,596,9,844.08,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1187,323,7,574.66,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1188,183,8,639.02,3,3,3,333,3.0,Promising,False,False,False
+1189,266,7,563.1700000000001,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1190,638,3,246.53,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1191,598,6,489.81999999999994,2,2,2,222,2.0,About to Sleep,False,True,False
+1192,584,3,123.07000000000001,3,1,1,311,1.6666666666666667,Other,False,False,False
+1193,587,8,756.3,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1194,584,8,689.6899999999999,3,3,3,333,3.0,Promising,False,False,False
+1195,444,5,383.34,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1196,342,10,715.43,3,3,3,333,3.0,Promising,False,False,False
+1197,650,8,556.51,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1198,591,10,805.38,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1199,581,5,331.05,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1200,643,3,162.68,1,1,1,111,1.0,Hibernating,False,True,False
+1201,222,10,671.62,3,3,3,333,3.0,Promising,False,False,False
+1202,232,10,957.99,3,3,3,333,3.0,Promising,False,False,False
+1203,630,6,467.86999999999995,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1204,356,6,478.53,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1205,619,7,454.77000000000004,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1206,594,8,729.66,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1207,581,9,654.6800000000001,3,3,3,333,3.0,Promising,False,False,False
+1208,585,7,588.79,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1209,354,4,270.73,3,1,2,312,2.0,Other,False,False,False
+1210,198,6,512.46,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1211,585,7,630.62,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1212,140,6,518.88,4,2,3,423,3.0,Potential Loyalists,False,False,False
+1213,313,10,722.38,3,3,3,333,3.0,Promising,False,False,False
+1214,598,7,494.5,2,2,2,222,2.0,About to Sleep,False,True,False
+1215,443,6,575.7,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1216,289,4,343.66,3,1,2,312,2.0,Other,False,False,False
+1217,596,5,430.19,2,2,2,222,2.0,About to Sleep,False,True,False
+1218,589,5,501.06,2,2,2,222,2.0,About to Sleep,False,True,False
+1219,606,9,799.69,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1220,216,8,735.09,3,3,3,333,3.0,Promising,False,False,False
+1221,587,3,327.78,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1222,589,7,677.36,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1223,619,6,652.65,1,2,3,123,2.0,Hibernating,False,True,False
+1224,604,8,757.47,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1225,629,4,440.25,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1226,584,7,780.31,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1227,600,6,499.21,2,2,2,222,2.0,About to Sleep,False,True,False
+1228,606,6,536.6800000000001,1,2,3,123,2.0,Hibernating,False,True,False
+1229,582,10,990.7099999999999,3,3,3,333,3.0,Promising,False,False,False
+1230,185,10,772.16,3,3,3,333,3.0,Promising,False,False,False
+1231,292,7,501.6,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1232,586,7,688.12,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1233,227,3,362.34000000000003,3,1,2,312,2.0,Other,False,False,False
+1234,588,3,229.37,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1235,604,6,475.89,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1236,596,10,848.93,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1237,142,8,778.01,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1238,609,6,511.54,1,2,3,123,2.0,Hibernating,False,True,False
+1239,522,4,269.84000000000003,3,1,2,312,2.0,Other,False,False,False
+1240,669,3,183.39,1,1,1,111,1.0,Hibernating,False,True,False
+1241,451,6,599.87,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1242,600,4,439.25,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1243,585,3,316.65,3,1,2,312,2.0,Other,False,False,False
+1244,276,7,629.62,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1245,604,7,523.25,1,2,3,123,2.0,Hibernating,False,True,False
+1246,605,9,970.34,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1247,180,7,580.45,4,2,3,423,3.0,Potential Loyalists,False,False,False
+1248,598,9,735.66,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1249,268,9,680.37,3,3,3,333,3.0,Promising,False,False,False
+1250,694,3,151.26,1,1,1,111,1.0,Hibernating,False,True,False
+1251,697,5,383.5,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1252,686,4,474.97,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1253,633,7,678.4,1,2,3,123,2.0,Hibernating,False,True,False
+1254,678,6,532.3000000000001,1,2,3,123,2.0,Hibernating,False,True,False
+1255,208,6,598.89,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1256,245,3,391.5,3,1,2,312,2.0,Other,False,False,False
+1257,317,3,183.56,3,1,1,311,1.6666666666666667,Other,False,False,False
+1258,208,4,266.34,3,1,2,312,2.0,Other,False,False,False
+1259,168,8,528.5799999999999,4,3,3,433,3.3333333333333335,Potential Loyalists,False,False,False
+1260,619,10,629.31,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1261,613,8,695.11,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1262,326,7,591.23,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1263,673,7,511.54,1,2,3,123,2.0,Hibernating,False,True,False
+1264,249,6,530.89,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1265,610,7,603.54,1,2,3,123,2.0,Hibernating,False,True,False
+1266,321,7,855.01,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1267,281,6,449.0,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1268,289,6,442.06,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1269,656,3,168.33,1,1,1,111,1.0,Hibernating,False,True,False
+1270,585,10,806.51,3,3,3,333,3.0,Promising,False,False,False
+1271,364,9,681.01,3,3,3,333,3.0,Promising,False,False,False
+1272,594,4,397.64,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1273,584,10,834.52,3,3,3,333,3.0,Promising,False,False,False
+1274,588,8,517.95,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1275,584,10,867.37,3,3,3,333,3.0,Promising,False,False,False
+1276,270,5,437.03999999999996,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1277,382,5,387.19,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1278,234,4,453.52,3,1,2,312,2.0,Other,False,False,False
+1279,207,10,770.36,3,3,3,333,3.0,Promising,False,False,False
+1280,619,10,921.8499999999999,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1281,641,4,411.11,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1282,181,3,259.02,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1283,242,7,629.01,3,2,3,323,2.6666666666666665,Promising,False,False,False
+1284,588,8,825.9200000000001,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1285,165,3,129.0,4,1,1,411,2.0,New Customers,False,False,False
+1286,625,4,279.8,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1287,398,4,371.99,3,1,2,312,2.0,Other,False,False,False
+1288,609,3,363.57,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1289,350,5,442.54,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1290,347,4,259.54,3,1,2,312,2.0,Other,False,False,False
+1291,242,4,392.82,3,1,2,312,2.0,Other,False,False,False
+1292,586,8,851.44,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1293,245,9,862.31,3,3,3,333,3.0,Promising,False,False,False
+1294,586,8,641.52,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1295,587,6,578.09,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1296,253,7,410.9,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1297,231,5,400.54,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1298,597,8,833.41,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1299,605,9,629.23,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1300,209,3,337.46,3,1,2,312,2.0,Other,False,False,False
+1301,608,2,73.41,1,1,1,111,1.0,Hibernating,False,True,False
+1302,652,3,213.35999999999999,1,1,1,111,1.0,Hibernating,False,True,False
+1303,606,7,350.17,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1304,638,5,274.34000000000003,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1305,645,4,257.42,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1306,598,5,240.09,2,2,2,222,2.0,About to Sleep,False,True,False
+1307,596,4,214.62,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1308,597,5,242.64,2,2,2,222,2.0,About to Sleep,False,True,False
+1309,608,6,266.5,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1310,613,2,156.92000000000002,1,1,1,111,1.0,Hibernating,False,True,False
+1311,590,5,299.94,2,2,2,222,2.0,About to Sleep,False,True,False
+1312,638,2,86.53999999999999,1,1,1,111,1.0,Hibernating,False,True,False
+1313,597,4,169.54,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1314,601,3,206.89,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1315,605,8,433.32,1,3,2,132,2.0,Lost,False,False,False
+1316,645,2,90.63,1,1,1,111,1.0,Hibernating,False,True,False
+1317,258,6,365.65000000000003,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1318,639,2,73.7,1,1,1,111,1.0,Hibernating,False,True,False
+1319,590,3,148.0,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1320,632,7,485.15,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1321,588,3,170.12,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1322,581,5,255.94,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1323,688,2,85.22,1,1,1,111,1.0,Hibernating,False,True,False
+1324,584,6,320.48,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1325,604,2,135.76,1,1,1,111,1.0,Hibernating,False,True,False
+1326,587,8,440.49,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1327,583,8,407.5,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1328,626,6,369.85,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1329,604,3,163.0,1,1,1,111,1.0,Hibernating,False,True,False
+1330,657,3,108.97,1,1,1,111,1.0,Hibernating,False,True,False
+1331,705,2,98.68,1,1,1,111,1.0,Hibernating,False,True,False
+1332,673,4,150.06,1,1,1,111,1.0,Hibernating,False,True,False
+1333,610,6,290.25,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1334,602,7,217.1,2,2,1,221,1.6666666666666667,About to Sleep,False,True,False
+1335,609,8,453.66,1,3,2,132,2.0,Lost,False,False,False
+1336,593,6,306.7,2,2,2,222,2.0,About to Sleep,False,True,False
+1337,608,2,99.44,1,1,1,111,1.0,Hibernating,False,True,False
+1338,615,6,270.08000000000004,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1339,304,8,473.1,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1340,642,2,169.95,1,1,1,111,1.0,Hibernating,False,True,False
+1341,582,3,167.12,3,1,1,311,1.6666666666666667,Other,False,False,False
+1342,635,3,184.68,1,1,1,111,1.0,Hibernating,False,True,False
+1343,586,3,130.07,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1344,652,2,111.5,1,1,1,111,1.0,Hibernating,False,True,False
+1345,619,8,404.48,1,3,2,132,2.0,Lost,False,False,False
+1346,581,7,384.92,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1347,588,4,217.17000000000002,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1348,613,8,624.01,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1349,613,3,184.25,1,1,1,111,1.0,Hibernating,False,True,False
+1350,632,7,496.29999999999995,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1351,623,4,194.89,1,1,1,111,1.0,Hibernating,False,True,False
+1352,596,4,244.29000000000002,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1353,625,2,119.98,1,1,1,111,1.0,Hibernating,False,True,False
+1354,617,3,223.39999999999998,1,1,1,111,1.0,Hibernating,False,True,False
+1355,683,2,100.78,1,1,1,111,1.0,Hibernating,False,True,False
+1356,588,8,548.16,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1357,648,3,171.51,1,1,1,111,1.0,Hibernating,False,True,False
+1358,582,6,289.44,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1359,595,2,100.6,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1360,623,7,353.97,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1361,589,8,421.91999999999996,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1362,585,4,288.5,3,1,2,312,2.0,Other,False,False,False
+1363,634,6,395.7,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1364,591,8,374.64,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1365,605,8,655.76,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1366,596,5,244.45999999999998,2,2,2,222,2.0,About to Sleep,False,True,False
+1367,623,3,213.10000000000002,1,1,1,111,1.0,Hibernating,False,True,False
+1368,603,4,198.46,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1369,599,8,420.21000000000004,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1370,320,3,178.46,3,1,1,311,1.6666666666666667,Other,False,False,False
+1371,586,2,134.64,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1372,624,7,411.99,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1373,182,8,500.36,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1374,628,3,145.49,1,1,1,111,1.0,Hibernating,False,True,False
+1375,581,4,292.97,3,1,2,312,2.0,Other,False,False,False
+1376,611,5,251.13000000000002,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1377,626,2,107.04,1,1,1,111,1.0,Hibernating,False,True,False
+1378,644,4,205.11,1,1,1,111,1.0,Hibernating,False,True,False
+1379,587,4,305.24,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1380,617,6,422.74,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1381,588,5,206.74,2,2,1,221,1.6666666666666667,About to Sleep,False,True,False
+1382,625,2,88.13999999999999,1,1,1,111,1.0,Hibernating,False,True,False
+1383,598,6,510.81,2,2,3,223,2.3333333333333335,About to Sleep,False,True,False
+1384,599,3,196.36,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1385,608,6,378.11,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1386,636,3,188.79,1,1,1,111,1.0,Hibernating,False,True,False
+1387,598,8,476.08000000000004,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1388,592,8,456.06,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1389,584,7,413.85999999999996,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1390,590,8,326.39,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1391,600,2,194.26,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1392,582,8,495.0,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1393,698,4,195.38,1,1,1,111,1.0,Hibernating,False,True,False
+1394,586,7,411.45,2,2,2,222,2.0,About to Sleep,False,True,False
+1395,591,7,242.08,2,2,2,222,2.0,About to Sleep,False,True,False
+1396,615,4,175.62,1,1,1,111,1.0,Hibernating,False,True,False
+1397,608,6,336.01,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1398,600,8,442.89,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1399,627,4,274.88,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1400,598,3,206.13,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1401,616,6,296.07,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1402,681,4,221.01999999999998,1,1,1,111,1.0,Hibernating,False,True,False
+1403,414,3,270.14,3,1,2,312,2.0,Other,False,False,False
+1404,649,2,137.22,1,1,1,111,1.0,Hibernating,False,True,False
+1405,598,3,185.78,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1406,601,8,367.83,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1407,618,5,312.29,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1408,587,6,381.6,2,2,2,222,2.0,About to Sleep,False,True,False
+1409,589,6,319.02,2,2,2,222,2.0,About to Sleep,False,True,False
+1410,618,2,50.21,1,1,1,111,1.0,Hibernating,False,True,False
+1411,607,5,216.97,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1412,621,7,344.27,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1413,622,4,203.82,1,1,1,111,1.0,Hibernating,False,True,False
+1414,586,8,519.69,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1415,619,6,387.81,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1416,586,8,452.76,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1417,608,8,487.07,1,3,2,132,2.0,Lost,False,False,False
+1418,282,4,221.93,3,1,1,311,1.6666666666666667,Other,False,False,False
+1419,628,2,107.80000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1420,588,3,138.51999999999998,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1421,582,5,340.27,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1422,582,5,150.09,3,2,1,321,2.0,Need Attention,False,False,False
+1423,591,3,129.78,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1424,587,8,429.49,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1425,613,4,252.69,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1426,613,4,159.29999999999998,1,1,1,111,1.0,Hibernating,False,True,False
+1427,646,4,222.5,1,1,1,111,1.0,Hibernating,False,True,False
+1428,588,6,374.15000000000003,2,2,2,222,2.0,About to Sleep,False,True,False
+1429,583,3,207.05,3,1,1,311,1.6666666666666667,Other,False,False,False
+1430,629,3,152.74,1,1,1,111,1.0,Hibernating,False,True,False
+1431,625,7,384.90999999999997,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1432,612,3,105.1,1,1,1,111,1.0,Hibernating,False,True,False
+1433,596,5,259.76,2,2,2,222,2.0,About to Sleep,False,True,False
+1434,586,7,336.86,2,2,2,222,2.0,About to Sleep,False,True,False
+1435,600,6,376.71000000000004,2,2,2,222,2.0,About to Sleep,False,True,False
+1436,598,5,316.94,2,2,2,222,2.0,About to Sleep,False,True,False
+1437,583,6,445.29,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1438,697,4,292.71000000000004,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1439,350,2,118.28,3,1,1,311,1.6666666666666667,Other,False,False,False
+1440,586,5,308.86,2,2,2,222,2.0,About to Sleep,False,True,False
+1441,585,5,329.02,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1442,606,4,141.44,1,1,1,111,1.0,Hibernating,False,True,False
+1443,627,6,430.46999999999997,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1444,620,4,252.67000000000002,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1445,607,4,247.94,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1446,641,3,91.81,1,1,1,111,1.0,Hibernating,False,True,False
+1447,587,8,306.39,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1448,609,7,481.42,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1449,674,5,242.24,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1450,584,8,526.3100000000001,3,3,3,333,3.0,Promising,False,False,False
+1451,593,5,253.56,2,2,2,222,2.0,About to Sleep,False,True,False
+1452,613,7,441.32,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1453,607,3,226.43,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1454,632,6,247.2,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1455,595,6,354.75,2,2,2,222,2.0,About to Sleep,False,True,False
+1456,475,6,348.63,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1457,583,3,149.84,3,1,1,311,1.6666666666666667,Other,False,False,False
+1458,591,4,258.94,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1459,617,2,116.57,1,1,1,111,1.0,Hibernating,False,True,False
+1460,604,8,439.21000000000004,1,3,2,132,2.0,Lost,False,False,False
+1461,589,7,418.52,2,2,2,222,2.0,About to Sleep,False,True,False
+1462,594,3,210.71,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1463,403,8,576.48,3,3,3,333,3.0,Promising,False,False,False
+1464,619,4,194.95,1,1,1,111,1.0,Hibernating,False,True,False
+1465,626,4,264.96000000000004,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1466,643,6,317.38,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1467,601,3,219.93,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1468,605,5,216.95999999999998,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1469,641,4,267.53,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1470,604,4,302.56,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1471,584,8,496.91,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1472,622,8,369.32,1,3,2,132,2.0,Lost,False,False,False
+1473,650,2,86.80000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1474,597,8,535.63,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1475,606,5,363.37,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1476,582,7,496.28999999999996,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1477,613,5,227.88,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1478,639,2,90.92,1,1,1,111,1.0,Hibernating,False,True,False
+1479,614,2,81.73,1,1,1,111,1.0,Hibernating,False,True,False
+1480,667,2,108.84,1,1,1,111,1.0,Hibernating,False,True,False
+1481,628,3,163.68,1,1,1,111,1.0,Hibernating,False,True,False
+1482,633,5,239.17000000000002,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1483,592,8,407.90000000000003,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1484,583,3,155.01,3,1,1,311,1.6666666666666667,Other,False,False,False
+1485,600,8,580.75,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1486,648,6,385.19,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1487,596,5,327.40000000000003,2,2,2,222,2.0,About to Sleep,False,True,False
+1488,602,6,332.95,2,2,2,222,2.0,About to Sleep,False,True,False
+1489,584,6,325.55,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1490,637,4,292.4,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1491,590,3,259.0,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1492,637,2,117.53999999999999,1,1,1,111,1.0,Hibernating,False,True,False
+1493,603,7,293.65000000000003,2,2,2,222,2.0,About to Sleep,False,True,False
+1494,583,8,555.36,3,3,3,333,3.0,Promising,False,False,False
+1495,592,5,299.5,2,2,2,222,2.0,About to Sleep,False,True,False
+1496,609,4,190.32,1,1,1,111,1.0,Hibernating,False,True,False
+1497,598,8,562.26,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1498,641,3,217.17,1,1,1,111,1.0,Hibernating,False,True,False
+1499,640,3,214.94,1,1,1,111,1.0,Hibernating,False,True,False
+1500,367,7,500.12,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1501,627,8,551.44,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1502,617,4,236.66,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1503,606,8,527.25,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1504,600,7,488.65,2,2,2,222,2.0,About to Sleep,False,True,False
+1505,590,2,136.14,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1506,607,4,350.73,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1507,684,4,244.57,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1508,648,8,489.28,1,3,2,132,2.0,Lost,False,False,False
+1509,257,7,427.94,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1510,591,4,301.89,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1511,593,7,410.64,2,2,2,222,2.0,About to Sleep,False,True,False
+1512,657,2,105.39000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1513,626,6,303.75,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1514,611,3,257.12,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1515,646,3,221.96,1,1,1,111,1.0,Hibernating,False,True,False
+1516,583,2,174.78,3,1,1,311,1.6666666666666667,Other,False,False,False
+1517,600,5,245.88000000000002,2,2,2,222,2.0,About to Sleep,False,True,False
+1518,603,5,404.04999999999995,2,2,2,222,2.0,About to Sleep,False,True,False
+1519,653,3,169.74,1,1,1,111,1.0,Hibernating,False,True,False
+1520,606,5,169.39,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1521,584,5,148.4,3,2,1,321,2.0,Need Attention,False,False,False
+1522,589,8,491.07,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1523,585,6,350.89,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1524,583,4,238.89,3,1,2,312,2.0,Other,False,False,False
+1525,603,3,200.98,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1526,606,8,451.57,1,3,2,132,2.0,Lost,False,False,False
+1527,597,4,319.98,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1528,317,2,138.38,3,1,1,311,1.6666666666666667,Other,False,False,False
+1529,676,7,440.71999999999997,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1530,661,2,123.0,1,1,1,111,1.0,Hibernating,False,True,False
+1531,671,2,156.36,1,1,1,111,1.0,Hibernating,False,True,False
+1532,640,3,210.31,1,1,1,111,1.0,Hibernating,False,True,False
+1533,601,2,145.9,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1534,620,4,294.6,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1535,670,3,159.85,1,1,1,111,1.0,Hibernating,False,True,False
+1536,606,5,266.18,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1537,608,7,327.37,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1538,631,2,131.8,1,1,1,111,1.0,Hibernating,False,True,False
+1539,617,3,200.98000000000002,1,1,1,111,1.0,Hibernating,False,True,False
+1540,597,8,388.07,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1541,677,5,316.38,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1542,590,3,152.18,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1543,588,5,332.82,2,2,2,222,2.0,About to Sleep,False,True,False
+1544,660,5,296.53,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1545,581,6,298.36,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1546,613,3,179.67000000000002,1,1,1,111,1.0,Hibernating,False,True,False
+1547,641,2,135.2,1,1,1,111,1.0,Hibernating,False,True,False
+1548,599,5,321.96,2,2,2,222,2.0,About to Sleep,False,True,False
+1549,585,8,492.9,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1550,593,3,198.87,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1551,582,8,463.15999999999997,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1552,584,8,416.06,3,3,2,332,2.6666666666666665,Need Attention,False,False,False
+1553,268,5,220.43,3,2,1,321,2.0,Need Attention,False,False,False
+1554,350,7,383.12,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1555,616,5,235.17,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1556,592,6,352.8,2,2,2,222,2.0,About to Sleep,False,True,False
+1557,614,3,193.83,1,1,1,111,1.0,Hibernating,False,True,False
+1558,600,8,507.24,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1559,626,7,352.5,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1560,588,2,84.88,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1561,603,3,287.56,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1562,604,4,207.99,1,1,1,111,1.0,Hibernating,False,True,False
+1563,581,2,114.88,3,1,1,311,1.6666666666666667,Other,False,False,False
+1564,587,7,411.84,2,2,2,222,2.0,About to Sleep,False,True,False
+1565,598,4,225.82999999999998,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1566,614,6,364.31,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1567,603,2,93.97999999999999,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1568,625,3,192.33,1,1,1,111,1.0,Hibernating,False,True,False
+1569,609,8,454.52,1,3,2,132,2.0,Lost,False,False,False
+1570,592,5,324.4,2,2,2,222,2.0,About to Sleep,False,True,False
+1571,585,6,275.31,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1572,590,2,80.91,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1573,600,6,345.83,2,2,2,222,2.0,About to Sleep,False,True,False
+1574,666,2,90.80000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1575,650,4,297.63,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1576,590,8,460.83,2,3,2,232,2.3333333333333335,About to Sleep,False,True,False
+1577,600,4,130.92,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1578,646,2,69.9,1,1,1,111,1.0,Hibernating,False,True,False
+1579,582,6,437.57,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1580,605,5,293.81,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1581,608,8,549.09,1,3,3,133,2.3333333333333335,Lost,False,False,False
+1582,635,7,464.42,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1583,581,7,412.6,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1584,648,2,161.41000000000003,1,1,1,111,1.0,Hibernating,False,True,False
+1585,613,4,104.91,1,1,1,111,1.0,Hibernating,False,True,False
+1586,603,8,562.02,2,3,3,233,2.6666666666666665,About to Sleep,False,True,False
+1587,606,5,276.14,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1588,363,5,326.68999999999994,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1589,615,5,374.33,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1590,582,5,404.27,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1591,612,4,252.70999999999998,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1592,691,2,113.02000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1593,641,4,159.19,1,1,1,111,1.0,Hibernating,False,True,False
+1594,641,8,371.23,1,3,2,132,2.0,Lost,False,False,False
+1595,632,7,401.42999999999995,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1596,586,4,237.06,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1597,676,3,184.59,1,1,1,111,1.0,Hibernating,False,True,False
+1598,586,6,357.4,2,2,2,222,2.0,About to Sleep,False,True,False
+1599,617,2,74.25,1,1,1,111,1.0,Hibernating,False,True,False
+1600,585,4,291.35,3,1,2,312,2.0,Other,False,False,False
+1601,41,5,344.88,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1602,518,1,37.8,3,1,1,311,1.6666666666666667,Other,False,False,False
+1603,678,3,218.0,1,1,1,111,1.0,Hibernating,False,True,False
+1604,603,5,266.24,2,2,2,222,2.0,About to Sleep,False,True,False
+1605,206,1,38.64,3,1,1,311,1.6666666666666667,Other,False,False,False
+1606,102,3,191.7,4,1,1,411,2.0,New Customers,False,False,False
+1607,271,5,354.8,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1608,373,2,173.19,3,1,1,311,1.6666666666666667,Other,False,False,False
+1609,163,1,70.64,4,1,1,411,2.0,New Customers,False,False,False
+1610,689,1,38.16,1,1,1,111,1.0,Hibernating,False,True,False
+1611,275,4,260.81,3,1,2,312,2.0,Other,False,False,False
+1612,656,1,46.74,1,1,1,111,1.0,Hibernating,False,True,False
+1613,190,3,77.59,3,1,1,311,1.6666666666666667,Other,False,False,False
+1614,396,3,186.63,3,1,1,311,1.6666666666666667,Other,False,False,False
+1615,662,1,26.22,1,1,1,111,1.0,Hibernating,False,True,False
+1616,54,4,161.59,5,1,1,511,2.3333333333333335,New Customers,False,False,False
+1617,627,5,332.78000000000003,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1618,652,4,218.01,1,1,1,111,1.0,Hibernating,False,True,False
+1619,278,5,300.21,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1620,611,2,114.25,1,1,1,111,1.0,Hibernating,False,True,False
+1621,330,2,104.61000000000001,3,1,1,311,1.6666666666666667,Other,False,False,False
+1622,583,4,224.01,3,1,1,311,1.6666666666666667,Other,False,False,False
+1623,448,2,167.12,3,1,1,311,1.6666666666666667,Other,False,False,False
+1624,419,4,252.32,3,1,2,312,2.0,Other,False,False,False
+1625,445,3,170.42000000000002,3,1,1,311,1.6666666666666667,Other,False,False,False
+1626,604,5,307.85,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1627,624,3,186.57,1,1,1,111,1.0,Hibernating,False,True,False
+1628,473,5,344.90999999999997,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1629,662,3,120.59,1,1,1,111,1.0,Hibernating,False,True,False
+1630,287,1,83.01,3,1,1,311,1.6666666666666667,Other,False,False,False
+1631,512,4,207.44,3,1,1,311,1.6666666666666667,Other,False,False,False
+1632,25,2,173.54000000000002,5,1,1,511,2.3333333333333335,New Customers,False,False,False
+1633,605,5,246.22,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1634,648,4,268.38,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1635,109,4,300.03,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1636,123,4,207.70999999999998,4,1,1,411,2.0,New Customers,False,False,False
+1637,103,3,155.82,4,1,1,411,2.0,New Customers,False,False,False
+1638,270,2,106.16999999999999,3,1,1,311,1.6666666666666667,Other,False,False,False
+1639,638,4,151.84,1,1,1,111,1.0,Hibernating,False,True,False
+1640,432,1,42.48,3,1,1,311,1.6666666666666667,Other,False,False,False
+1641,640,5,329.1,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1642,599,2,132.55,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1643,30,3,187.95000000000002,5,1,1,511,2.3333333333333335,New Customers,False,False,False
+1644,622,4,196.39999999999998,1,1,1,111,1.0,Hibernating,False,True,False
+1645,620,2,100.06,1,1,1,111,1.0,Hibernating,False,True,False
+1646,675,1,68.60000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1647,624,4,279.27,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1648,288,2,125.53,3,1,1,311,1.6666666666666667,Other,False,False,False
+1649,586,3,107.30000000000001,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1650,666,4,214.92,1,1,1,111,1.0,Hibernating,False,True,False
+1651,559,1,78.03,3,1,1,311,1.6666666666666667,Other,False,False,False
+1652,85,2,127.89,4,1,1,411,2.0,New Customers,False,False,False
+1653,599,5,330.19,2,2,2,222,2.0,About to Sleep,False,True,False
+1654,115,5,291.25,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1655,102,4,247.89,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1656,34,5,305.59000000000003,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1657,297,3,146.58,3,1,1,311,1.6666666666666667,Other,False,False,False
+1658,608,5,265.11,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1659,111,1,75.1,4,1,1,411,2.0,New Customers,False,False,False
+1660,371,3,191.5,3,1,1,311,1.6666666666666667,Other,False,False,False
+1661,689,1,69.24,1,1,1,111,1.0,Hibernating,False,True,False
+1662,583,4,237.05,3,1,2,312,2.0,Other,False,False,False
+1663,20,3,253.69,5,1,2,512,2.6666666666666665,New Customers,False,False,False
+1664,646,5,263.07,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1665,179,1,99.24,4,1,1,411,2.0,New Customers,False,False,False
+1666,408,1,73.19999999999999,3,1,1,311,1.6666666666666667,Other,False,False,False
+1667,121,5,328.49,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1668,584,3,206.95,3,1,1,311,1.6666666666666667,Other,False,False,False
+1669,604,2,94.92,1,1,1,111,1.0,Hibernating,False,True,False
+1670,486,5,309.22,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1671,713,1,72.12,1,1,1,111,1.0,Hibernating,False,True,False
+1672,592,1,61.8,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1673,722,2,115.44999999999999,1,1,1,111,1.0,Hibernating,False,True,False
+1674,515,3,220.35000000000002,3,1,1,311,1.6666666666666667,Other,False,False,False
+1675,211,3,138.45,3,1,1,311,1.6666666666666667,Other,False,False,False
+1676,170,3,242.28000000000003,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1677,359,3,126.72,3,1,1,311,1.6666666666666667,Other,False,False,False
+1678,608,5,297.63,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1679,628,4,257.84,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1680,593,5,334.96999999999997,2,2,2,222,2.0,About to Sleep,False,True,False
+1681,98,4,258.47,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1682,88,3,228.23,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1683,273,5,265.02,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1684,128,2,54.78,4,1,1,411,2.0,New Customers,False,False,False
+1685,212,3,198.45999999999998,3,1,1,311,1.6666666666666667,Other,False,False,False
+1686,354,3,264.88,3,1,2,312,2.0,Other,False,False,False
+1687,345,4,211.78,3,1,1,311,1.6666666666666667,Other,False,False,False
+1688,586,5,265.21000000000004,2,2,2,222,2.0,About to Sleep,False,True,False
+1689,622,4,170.29000000000002,1,1,1,111,1.0,Hibernating,False,True,False
+1690,259,2,123.17999999999999,3,1,1,311,1.6666666666666667,Other,False,False,False
+1691,187,1,48.86,3,1,1,311,1.6666666666666667,Other,False,False,False
+1692,543,1,29.9,3,1,1,311,1.6666666666666667,Other,False,False,False
+1693,650,4,164.11,1,1,1,111,1.0,Hibernating,False,True,False
+1694,318,4,167.04,3,1,1,311,1.6666666666666667,Other,False,False,False
+1695,607,3,167.94,1,1,1,111,1.0,Hibernating,False,True,False
+1696,237,4,237.04000000000002,3,1,2,312,2.0,Other,False,False,False
+1697,603,4,242.33,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1698,82,4,141.41,4,1,1,411,2.0,New Customers,False,False,False
+1699,593,5,361.99,2,2,2,222,2.0,About to Sleep,False,True,False
+1700,584,4,258.61,3,1,2,312,2.0,Other,False,False,False
+1701,597,4,266.34000000000003,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1702,161,5,283.9,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1703,590,1,98.19,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1704,277,2,52.900000000000006,3,1,1,311,1.6666666666666667,Other,False,False,False
+1705,549,1,59.400000000000006,3,1,1,311,1.6666666666666667,Other,False,False,False
+1706,617,2,89.82,1,1,1,111,1.0,Hibernating,False,True,False
+1707,651,4,262.92,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1708,607,3,196.26999999999998,1,1,1,111,1.0,Hibernating,False,True,False
+1709,651,4,226.64,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1710,103,1,44.8,4,1,1,411,2.0,New Customers,False,False,False
+1711,49,2,97.34,5,1,1,511,2.3333333333333335,New Customers,False,False,False
+1712,603,5,281.42,2,2,2,222,2.0,About to Sleep,False,True,False
+1713,603,3,102.09,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1714,435,4,297.15,3,1,2,312,2.0,Other,False,False,False
+1715,643,3,105.84,1,1,1,111,1.0,Hibernating,False,True,False
+1716,26,5,397.44,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1717,90,4,173.32,4,1,1,411,2.0,New Customers,False,False,False
+1718,156,5,305.69,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1719,199,4,248.98,3,1,2,312,2.0,Other,False,False,False
+1720,97,5,315.42,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1721,412,2,99.7,3,1,1,311,1.6666666666666667,Other,False,False,False
+1722,39,5,366.2,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1723,308,2,51.48,3,1,1,311,1.6666666666666667,Other,False,False,False
+1724,599,1,66.8,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1725,272,5,225.58,3,2,1,321,2.0,Need Attention,False,False,False
+1726,607,5,232.23000000000002,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1727,668,3,174.78,1,1,1,111,1.0,Hibernating,False,True,False
+1728,598,5,231.39999999999998,2,2,2,222,2.0,About to Sleep,False,True,False
+1729,647,2,112.16999999999999,1,1,1,111,1.0,Hibernating,False,True,False
+1730,704,2,137.9,1,1,1,111,1.0,Hibernating,False,True,False
+1731,284,1,31.56,3,1,1,311,1.6666666666666667,Other,False,False,False
+1732,121,5,204.78,4,2,1,421,2.3333333333333335,Potential Loyalists,False,False,False
+1733,605,2,81.18,1,1,1,111,1.0,Hibernating,False,True,False
+1734,626,3,188.05,1,1,1,111,1.0,Hibernating,False,True,False
+1735,526,1,91.08,3,1,1,311,1.6666666666666667,Other,False,False,False
+1736,329,1,81.45,3,1,1,311,1.6666666666666667,Other,False,False,False
+1737,250,5,293.09,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1738,581,5,244.53999999999996,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1739,443,2,137.54,3,1,1,311,1.6666666666666667,Other,False,False,False
+1740,662,2,86.72,1,1,1,111,1.0,Hibernating,False,True,False
+1741,117,5,281.72,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1742,617,3,165.23999999999998,1,1,1,111,1.0,Hibernating,False,True,False
+1743,627,4,189.66000000000003,1,1,1,111,1.0,Hibernating,False,True,False
+1744,106,5,229.4,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1745,183,4,209.69,3,1,1,311,1.6666666666666667,Other,False,False,False
+1746,51,4,158.67,5,1,1,511,2.3333333333333335,New Customers,False,False,False
+1747,83,3,227.23,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1748,364,3,129.76999999999998,3,1,1,311,1.6666666666666667,Other,False,False,False
+1749,627,3,80.58000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1750,581,1,86.0,3,1,1,311,1.6666666666666667,Other,False,False,False
+1751,603,5,270.5,2,2,2,222,2.0,About to Sleep,False,True,False
+1752,53,5,346.04,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1753,443,2,71.68,3,1,1,311,1.6666666666666667,Other,False,False,False
+1754,689,4,292.97,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1755,147,4,258.33000000000004,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1756,631,5,267.14,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1757,136,5,367.83,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1758,460,2,105.5,3,1,1,311,1.6666666666666667,Other,False,False,False
+1759,106,5,273.61,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1760,751,3,212.21,1,1,1,111,1.0,Hibernating,False,True,False
+1761,594,4,245.39999999999998,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1762,613,4,127.86,1,1,1,111,1.0,Hibernating,False,True,False
+1763,295,4,266.46,3,1,2,312,2.0,Other,False,False,False
+1764,581,5,303.21,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1765,669,5,178.58,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1766,160,3,201.52,4,1,1,411,2.0,New Customers,False,False,False
+1767,51,3,50.26,5,1,1,511,2.3333333333333335,New Customers,False,False,False
+1768,122,5,370.32,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1769,624,5,250.24,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1770,599,2,126.26,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1771,220,2,154.67000000000002,3,1,1,311,1.6666666666666667,Other,False,False,False
+1772,127,5,287.28,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1773,642,4,175.85,1,1,1,111,1.0,Hibernating,False,True,False
+1774,65,3,260.85,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1775,214,2,136.35,3,1,1,311,1.6666666666666667,Other,False,False,False
+1776,235,2,93.91999999999999,3,1,1,311,1.6666666666666667,Other,False,False,False
+1777,406,2,99.53999999999999,3,1,1,311,1.6666666666666667,Other,False,False,False
+1778,586,5,265.65999999999997,2,2,2,222,2.0,About to Sleep,False,True,False
+1779,110,5,430.21999999999997,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1780,610,5,305.58000000000004,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1781,94,5,192.39,4,2,1,421,2.3333333333333335,Potential Loyalists,False,False,False
+1782,625,1,34.95,1,1,1,111,1.0,Hibernating,False,True,False
+1783,639,1,38.9,1,1,1,111,1.0,Hibernating,False,True,False
+1784,584,5,201.91,3,2,1,321,2.0,Need Attention,False,False,False
+1785,132,4,265.16999999999996,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1786,587,2,149.25,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1787,592,4,218.43,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1788,384,5,178.56,3,2,1,321,2.0,Need Attention,False,False,False
+1789,150,4,267.03000000000003,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1790,179,4,168.54,4,1,1,411,2.0,New Customers,False,False,False
+1791,293,3,260.72,3,1,2,312,2.0,Other,False,False,False
+1792,434,1,49.28,3,1,1,311,1.6666666666666667,Other,False,False,False
+1793,145,4,204.32,4,1,1,411,2.0,New Customers,False,False,False
+1794,44,5,289.94,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1795,621,1,89.28,1,1,1,111,1.0,Hibernating,False,True,False
+1796,462,1,93.84,3,1,1,311,1.6666666666666667,Other,False,False,False
+1797,590,3,216.97,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1798,71,4,116.12,4,1,1,411,2.0,New Customers,False,False,False
+1799,314,3,119.0,3,1,1,311,1.6666666666666667,Other,False,False,False
+1800,310,3,80.75,3,1,1,311,1.6666666666666667,Other,False,False,False
+1801,645,4,244.0,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1802,554,1,31.98,3,1,1,311,1.6666666666666667,Other,False,False,False
+1803,630,4,194.18,1,1,1,111,1.0,Hibernating,False,True,False
+1804,467,1,98.94,3,1,1,311,1.6666666666666667,Other,False,False,False
+1805,593,2,95.82,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1806,383,1,92.76,3,1,1,311,1.6666666666666667,Other,False,False,False
+1807,600,2,127.05000000000001,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1808,386,2,157.05,3,1,1,311,1.6666666666666667,Other,False,False,False
+1809,599,4,288.21999999999997,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1810,639,4,248.88,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1811,126,1,38.97,4,1,1,411,2.0,New Customers,False,False,False
+1812,718,2,168.07,1,1,1,111,1.0,Hibernating,False,True,False
+1813,650,1,76.95,1,1,1,111,1.0,Hibernating,False,True,False
+1814,674,5,201.86,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1815,641,4,258.04,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1816,600,3,124.83,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1817,379,1,84.0,3,1,1,311,1.6666666666666667,Other,False,False,False
+1818,711,4,186.46,1,1,1,111,1.0,Hibernating,False,True,False
+1819,320,3,151.20999999999998,3,1,1,311,1.6666666666666667,Other,False,False,False
+1820,489,1,27.9,3,1,1,311,1.6666666666666667,Other,False,False,False
+1821,231,5,195.64,3,2,1,321,2.0,Need Attention,False,False,False
+1822,492,2,116.46,3,1,1,311,1.6666666666666667,Other,False,False,False
+1823,216,3,121.36,3,1,1,311,1.6666666666666667,Other,False,False,False
+1824,322,5,175.57999999999998,3,2,1,321,2.0,Need Attention,False,False,False
+1825,154,4,249.51000000000002,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1826,595,5,346.91,2,2,2,222,2.0,About to Sleep,False,True,False
+1827,416,3,154.93,3,1,1,311,1.6666666666666667,Other,False,False,False
+1828,600,4,165.77999999999997,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1829,146,1,16.64,4,1,1,411,2.0,New Customers,False,False,False
+1830,598,3,197.03,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1831,590,4,199.06,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1832,357,4,345.08,3,1,2,312,2.0,Other,False,False,False
+1833,583,2,58.150000000000006,3,1,1,311,1.6666666666666667,Other,False,False,False
+1834,221,1,77.8,3,1,1,311,1.6666666666666667,Other,False,False,False
+1835,499,1,59.35,3,1,1,311,1.6666666666666667,Other,False,False,False
+1836,143,2,130.85,4,1,1,411,2.0,New Customers,False,False,False
+1837,601,5,245.94,2,2,2,222,2.0,About to Sleep,False,True,False
+1838,120,5,288.38,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1839,271,5,244.87,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1840,219,1,40.2,3,1,1,311,1.6666666666666667,Other,False,False,False
+1841,588,4,235.19,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1842,601,1,29.1,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1843,643,4,207.95,1,1,1,111,1.0,Hibernating,False,True,False
+1844,78,2,175.26,4,1,1,411,2.0,New Customers,False,False,False
+1845,563,2,110.38,3,1,1,311,1.6666666666666667,Other,False,False,False
+1846,404,2,47.599999999999994,3,1,1,311,1.6666666666666667,Other,False,False,False
+1847,288,5,168.11,3,2,1,321,2.0,Need Attention,False,False,False
+1848,613,5,214.37,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1849,144,1,62.9,4,1,1,411,2.0,New Customers,False,False,False
+1850,227,4,267.25,3,1,2,312,2.0,Other,False,False,False
+1851,355,3,185.95999999999998,3,1,1,311,1.6666666666666667,Other,False,False,False
+1852,79,1,16.48,4,1,1,411,2.0,New Customers,False,False,False
+1853,158,2,106.38999999999999,4,1,1,411,2.0,New Customers,False,False,False
+1854,629,3,155.26,1,1,1,111,1.0,Hibernating,False,True,False
+1855,586,2,66.87,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1856,306,1,60.2,3,1,1,311,1.6666666666666667,Other,False,False,False
+1857,125,5,297.02,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1858,102,1,11.52,4,1,1,411,2.0,New Customers,False,False,False
+1859,192,5,352.31,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1860,244,5,280.06,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1861,748,1,97.08,1,1,1,111,1.0,Hibernating,False,True,False
+1862,698,2,106.11,1,1,1,111,1.0,Hibernating,False,True,False
+1863,602,4,281.55,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1864,614,1,52.22,1,1,1,111,1.0,Hibernating,False,True,False
+1865,380,2,128.88,3,1,1,311,1.6666666666666667,Other,False,False,False
+1866,104,5,274.53,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1867,221,4,204.64,3,1,1,311,1.6666666666666667,Other,False,False,False
+1868,590,4,242.09,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1869,334,4,193.68,3,1,1,311,1.6666666666666667,Other,False,False,False
+1870,189,3,115.78999999999999,3,1,1,311,1.6666666666666667,Other,False,False,False
+1871,732,1,43.38,1,1,1,111,1.0,Hibernating,False,True,False
+1872,396,5,299.02,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1873,51,5,398.78,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1874,643,5,347.57,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1875,236,2,95.26,3,1,1,311,1.6666666666666667,Other,False,False,False
+1876,195,2,152.64,3,1,1,311,1.6666666666666667,Other,False,False,False
+1877,590,4,190.06,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1878,365,1,90.9,3,1,1,311,1.6666666666666667,Other,False,False,False
+1879,25,5,344.78,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1880,592,2,169.84000000000003,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1881,596,2,50.17,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1882,592,4,247.37,2,1,2,212,1.6666666666666667,Hibernating,False,True,False
+1883,354,1,69.36,3,1,1,311,1.6666666666666667,Other,False,False,False
+1884,624,5,256.61,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1885,668,3,129.22,1,1,1,111,1.0,Hibernating,False,True,False
+1886,641,3,168.57,1,1,1,111,1.0,Hibernating,False,True,False
+1887,616,5,121.97,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1888,626,4,279.57,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1889,237,3,146.24,3,1,1,311,1.6666666666666667,Other,False,False,False
+1890,707,2,109.85,1,1,1,111,1.0,Hibernating,False,True,False
+1891,277,5,309.62,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1892,748,1,91.78,1,1,1,111,1.0,Hibernating,False,True,False
+1893,129,5,326.08000000000004,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1894,638,5,305.40999999999997,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1895,252,3,163.3,3,1,1,311,1.6666666666666667,Other,False,False,False
+1896,597,2,180.14000000000001,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1897,609,4,161.85,1,1,1,111,1.0,Hibernating,False,True,False
+1898,96,5,321.57,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1899,599,3,115.21000000000001,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1900,610,4,244.43,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1901,715,1,89.6,1,1,1,111,1.0,Hibernating,False,True,False
+1902,677,1,50.61,1,1,1,111,1.0,Hibernating,False,True,False
+1903,643,4,115.74000000000001,1,1,1,111,1.0,Hibernating,False,True,False
+1904,147,4,283.22,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1905,205,4,198.62,3,1,1,311,1.6666666666666667,Other,False,False,False
+1906,671,3,159.9,1,1,1,111,1.0,Hibernating,False,True,False
+1907,701,1,93.4,1,1,1,111,1.0,Hibernating,False,True,False
+1908,213,5,208.13,3,2,1,321,2.0,Need Attention,False,False,False
+1909,584,5,217.01,3,2,1,321,2.0,Need Attention,False,False,False
+1910,114,2,92.1,4,1,1,411,2.0,New Customers,False,False,False
+1911,630,5,189.85,1,2,1,121,1.3333333333333333,Hibernating,False,True,False
+1912,675,1,15.82,1,1,1,111,1.0,Hibernating,False,True,False
+1913,626,4,199.98999999999998,1,1,1,111,1.0,Hibernating,False,True,False
+1914,739,1,96.77,1,1,1,111,1.0,Hibernating,False,True,False
+1915,579,1,48.51,3,1,1,311,1.6666666666666667,Other,False,False,False
+1916,212,4,250.24,3,1,2,312,2.0,Other,False,False,False
+1917,584,1,98.64,3,1,1,311,1.6666666666666667,Other,False,False,False
+1918,656,2,93.17,1,1,1,111,1.0,Hibernating,False,True,False
+1919,586,3,169.37,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1920,624,3,112.47,1,1,1,111,1.0,Hibernating,False,True,False
+1921,293,2,140.52,3,1,1,311,1.6666666666666667,Other,False,False,False
+1922,187,5,369.06,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1923,111,3,145.89000000000001,4,1,1,411,2.0,New Customers,False,False,False
+1924,701,2,164.85000000000002,1,1,1,111,1.0,Hibernating,False,True,False
+1925,226,4,206.73,3,1,1,311,1.6666666666666667,Other,False,False,False
+1926,86,3,269.9,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1927,602,1,39.87,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1928,108,4,164.42,4,1,1,411,2.0,New Customers,False,False,False
+1929,342,1,25.02,3,1,1,311,1.6666666666666667,Other,False,False,False
+1930,217,4,256.58,3,1,2,312,2.0,Other,False,False,False
+1931,750,1,81.66,1,1,1,111,1.0,Hibernating,False,True,False
+1932,655,2,91.84,1,1,1,111,1.0,Hibernating,False,True,False
+1933,50,5,296.84000000000003,5,2,2,522,3.0,Potential Loyalists,False,False,False
+1934,77,5,292.69,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1935,215,4,193.4,3,1,1,311,1.6666666666666667,Other,False,False,False
+1936,261,1,45.64,3,1,1,311,1.6666666666666667,Other,False,False,False
+1937,627,5,285.24,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1938,614,2,174.87,1,1,1,111,1.0,Hibernating,False,True,False
+1939,638,3,121.43,1,1,1,111,1.0,Hibernating,False,True,False
+1940,311,3,113.46000000000001,3,1,1,311,1.6666666666666667,Other,False,False,False
+1941,69,5,305.46,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1942,80,4,245.26,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1943,187,2,156.84,3,1,1,311,1.6666666666666667,Other,False,False,False
+1944,646,3,211.15,1,1,1,111,1.0,Hibernating,False,True,False
+1945,383,2,72.69,3,1,1,311,1.6666666666666667,Other,False,False,False
+1946,639,5,294.5,1,2,2,122,1.6666666666666667,Hibernating,False,True,False
+1947,583,5,275.6,3,2,2,322,2.3333333333333335,Need Attention,False,False,False
+1948,637,1,40.92,1,1,1,111,1.0,Hibernating,False,True,False
+1949,128,5,261.78000000000003,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1950,132,4,209.93,4,1,1,411,2.0,New Customers,False,False,False
+1951,287,3,153.70999999999998,3,1,1,311,1.6666666666666667,Other,False,False,False
+1952,112,3,88.17999999999999,4,1,1,411,2.0,New Customers,False,False,False
+1953,713,1,13.95,1,1,1,111,1.0,Hibernating,False,True,False
+1954,63,5,366.87,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1955,106,5,349.3,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1956,72,3,124.06,4,1,1,411,2.0,New Customers,False,False,False
+1957,222,2,146.44,3,1,1,311,1.6666666666666667,Other,False,False,False
+1958,744,1,73.0,1,1,1,111,1.0,Hibernating,False,True,False
+1959,587,3,134.28,2,1,1,211,1.3333333333333333,Hibernating,False,True,False
+1960,476,1,53.9,3,1,1,311,1.6666666666666667,Other,False,False,False
+1961,134,5,231.11,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1962,207,5,204.07999999999998,3,2,1,321,2.0,Need Attention,False,False,False
+1963,137,1,85.2,4,1,1,411,2.0,New Customers,False,False,False
+1964,652,4,188.41,1,1,1,111,1.0,Hibernating,False,True,False
+1965,591,5,318.52,2,2,2,222,2.0,About to Sleep,False,True,False
+1966,598,5,156.97,2,2,1,221,1.6666666666666667,About to Sleep,False,True,False
+1967,276,1,70.48,3,1,1,311,1.6666666666666667,Other,False,False,False
+1968,588,5,281.37,2,2,2,222,2.0,About to Sleep,False,True,False
+1969,549,1,61.95,3,1,1,311,1.6666666666666667,Other,False,False,False
+1970,189,3,96.87,3,1,1,311,1.6666666666666667,Other,False,False,False
+1971,174,4,229.47000000000003,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1972,616,4,240.95000000000002,1,1,2,112,1.3333333333333333,Hibernating,False,True,False
+1973,582,1,41.76,3,1,1,311,1.6666666666666667,Other,False,False,False
+1974,415,3,152.19,3,1,1,311,1.6666666666666667,Other,False,False,False
+1975,273,4,265.68,3,1,2,312,2.0,Other,False,False,False
+1976,221,4,224.41,3,1,1,311,1.6666666666666667,Other,False,False,False
+1977,734,1,51.39,1,1,1,111,1.0,Hibernating,False,True,False
+1978,132,5,343.23,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1979,98,2,138.16,4,1,1,411,2.0,New Customers,False,False,False
+1980,93,5,249.74,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1981,117,4,260.09,4,1,2,412,2.3333333333333335,New Customers,False,False,False
+1982,127,5,372.17,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1983,220,3,226.1,3,1,1,311,1.6666666666666667,Other,False,False,False
+1984,598,5,323.2,2,2,2,222,2.0,About to Sleep,False,True,False
+1985,654,2,145.14,1,1,1,111,1.0,Hibernating,False,True,False
+1986,384,1,85.05,3,1,1,311,1.6666666666666667,Other,False,False,False
+1987,604,2,146.1,1,1,1,111,1.0,Hibernating,False,True,False
+1988,195,3,181.94,3,1,1,311,1.6666666666666667,Other,False,False,False
+1989,594,5,355.59000000000003,2,2,2,222,2.0,About to Sleep,False,True,False
+1990,404,4,150.95,3,1,1,311,1.6666666666666667,Other,False,False,False
+1991,105,2,159.92,4,1,1,411,2.0,New Customers,False,False,False
+1992,699,1,81.99,1,1,1,111,1.0,Hibernating,False,True,False
+1993,76,5,380.33,4,2,2,422,2.6666666666666665,Potential Loyalists,False,False,False
+1994,406,1,84.27,3,1,1,311,1.6666666666666667,Other,False,False,False
+1995,653,1,88.76,1,1,1,111,1.0,Hibernating,False,True,False
+1996,215,3,211.07,3,1,1,311,1.6666666666666667,Other,False,False,False
+1997,655,3,122.68,1,1,1,111,1.0,Hibernating,False,True,False
+1998,58,4,270.58,5,1,2,512,2.6666666666666665,New Customers,False,False,False
+1999,718,1,58.59,1,1,1,111,1.0,Hibernating,False,True,False
+2000,609,2,110.25,1,1,1,111,1.0,Hibernating,False,True,False

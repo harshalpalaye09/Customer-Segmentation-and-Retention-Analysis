@@ -1,0 +1,28 @@
+CustomerID,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,RFM_Score_Avg,Segment,High_Value,At_Risk,Priority
+140,589,35,9668.97,2,5,5,255,4.0,About to Sleep,True,True,True
+99,590,26,7781.13,2,5,5,255,4.0,About to Sleep,True,True,True
+63,593,28,7615.41,2,5,5,255,4.0,About to Sleep,True,True,True
+196,588,25,6001.82,2,5,5,255,4.0,About to Sleep,True,True,True
+131,588,22,5519.7,2,5,5,255,4.0,About to Sleep,True,True,True
+62,587,19,5131.18,2,5,5,255,4.0,About to Sleep,True,True,True
+314,588,25,4143.73,2,5,5,255,4.0,About to Sleep,True,True,True
+489,614,23,4125.78,1,5,5,155,3.6666666666666665,At Risk,True,True,True
+305,588,22,3826.3199999999997,2,5,5,255,4.0,About to Sleep,True,True,True
+392,586,20,3780.95,2,5,5,255,4.0,About to Sleep,True,True,True
+279,587,21,3477.62,2,5,5,255,4.0,About to Sleep,True,True,True
+497,601,25,3435.7599999999998,2,5,5,255,4.0,About to Sleep,True,True,True
+266,595,21,3392.34,2,5,5,255,4.0,About to Sleep,True,True,True
+387,591,18,3210.92,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+837,591,20,3132.28,2,5,5,255,4.0,About to Sleep,True,True,True
+846,589,19,3120.86,2,5,5,255,4.0,About to Sleep,True,True,True
+481,593,18,3117.33,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+946,614,19,3080.73,1,5,5,155,3.6666666666666665,At Risk,True,True,True
+1028,589,18,3035.17,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+821,603,20,3027.86,2,5,5,255,4.0,About to Sleep,True,True,True
+847,588,19,3002.05,2,5,5,255,4.0,About to Sleep,True,True,True
+793,599,19,2998.77,2,5,5,255,4.0,About to Sleep,True,True,True
+922,591,18,2955.19,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+818,586,19,2891.67,2,5,5,255,4.0,About to Sleep,True,True,True
+834,586,18,2860.19,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+1018,593,17,2847.84,2,4,5,245,3.6666666666666665,About to Sleep,True,True,True
+844,592,19,2846.23,2,5,5,255,4.0,About to Sleep,True,True,True
